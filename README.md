@@ -173,6 +173,16 @@ The final run also included deliberately unsupported questions such as fictional
 > [!NOTE]
 > **Accuracy scope matters.** The benchmark is intentionally tied to one corpus: RIL BRSR FY 2024–25. A new PDF can be ingested through the same pipeline, but its accuracy should be established with a new evaluation set.
 
+### Known limits of this benchmark, and how they are being tested
+
+| Limit | Test added |
+|---|---|
+| The questions were written against the same report the system was tuned on | `evaluation/heldout_questions.template.json`: a held-out set for a second company's BRSR, run with no code changes |
+| The structured rerank boost was added for one table question (Q18, female share of the Board) | `STRUCTURED_BOOST=0` / `--no-structured-boost`; `benchmark_retrieval.py` now reports hybrid retrieval with and without it |
+| The two refusal questions (moon mining, Mars missions) are easy to reject | `evaluation/hard_abstention_questions.json`: real metrics asked for years the report does not cover, so the retriever finds tables that look relevant and the model must still refuse |
+
+Results for these runs will be added here once measured.
+
 ---
 
 ## 🧱 System components
@@ -253,27 +263,47 @@ flowchart LR
 
 ## 🧪 Reproducible evaluation
 
-The repository contains:
-
 ```text
 evaluation/
-├── golden_questions.json
-├── run_evaluation.py
-├── benchmark_retrieval.py
-└── results/
-    └── latest_results.json
+├── golden_questions.json             # 20 questions, RIL BRSR FY 2024-25
+├── hard_abstention_questions.json    # 8 refusal tests: right metric, wrong year
+├── heldout_questions.template.json   # format for a second company's report
+├── run_evaluation.py                 # retrieval + answers + refusals
+├── benchmark_retrieval.py            # dense vs BM25 vs hybrid (with/without boost)
+└── results/                          # JSON reports (committed)
 ```
 
-Run the full benchmark:
+Run the full benchmark (retrieval, answers and refusals):
 
 ```powershell
-python evaluation\\run_evaluation.py
+python evaluation\run_evaluation.py
+python evaluation\run_evaluation.py --no-structured-boost
+python evaluation\run_evaluation.py --dataset evaluation\hard_abstention_questions.json
 ```
 
 Run retrieval-only experiments without calling the LLM:
 
 ```powershell
-python evaluation\\benchmark_retrieval.py
+python evaluation\benchmark_retrieval.py
+```
+
+Held-out test on a second report (ingest it first and note the returned `document_id`):
+
+```powershell
+python evaluation\run_evaluation.py --dataset evaluation\heldout_questions.json --document-id <id>
+python evaluation\benchmark_retrieval.py --dataset evaluation\heldout_questions.json --document-id <id>
+```
+
+### Automated tests
+
+`tests/` covers page-aware chunking, PDF extraction, BM25 query expansion, rank fusion,
+the structured boost switch, refusal handling, and every API endpoint (with storage,
+retrieval and the LLM stubbed, so no API keys are needed). GitHub Actions runs them on
+every push and pull request:
+
+```powershell
+pip install -r requirements.txt pytest httpx
+python -m pytest
 ```
 
 The detailed evaluation methodology and project report are maintained separately so the README remains a high-signal project overview.

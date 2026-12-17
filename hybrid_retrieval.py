@@ -1,6 +1,15 @@
+import os
+
 from embeddings import embed_texts
 from vectorstore import get_all_chunks, query_similar
 from rank_bm25 import BM25Okapi
+
+# The structured boost was added to fix one table-heavy benchmark question
+# (female share of the Board / KMP). It is on by default for the live app and
+# can be switched off to measure retrieval without it:
+#   STRUCTURED_BOOST=0, or use_structured_boost=False, or
+#   python evaluation/benchmark_retrieval.py  (reports both variants)
+STRUCTURED_BOOST_DEFAULT = os.getenv("STRUCTURED_BOOST", "1").strip().lower() not in ("0", "false", "no", "off")
 
 # BRSR/ESG reports often use formal variants such as "females" and
 # "percentage of females" while users ask with "female" or "percent".
@@ -63,7 +72,10 @@ def structured_query_boost(question, text):
     return 0.0
 
 
-def reciprocal_rank_fusion(dense, bm25_scores, records, question=None, alpha=0.5, k=60):
+def reciprocal_rank_fusion(dense, bm25_scores, records, question=None, alpha=0.5, k=60, use_structured_boost=None):
+    if use_structured_boost is None:
+        use_structured_boost = STRUCTURED_BOOST_DEFAULT
+
     dense_rank = {
         item["chunk_id"]: rank
         for rank, item in enumerate(dense, start=1)
@@ -89,14 +101,15 @@ def reciprocal_rank_fusion(dense, bm25_scores, records, question=None, alpha=0.5
         if chunk_id in bm25_rank:
             score += (1 - alpha) / (k + bm25_rank[chunk_id])
 
-        score += structured_query_boost(question or "", record["text"])
+        if use_structured_boost:
+            score += structured_query_boost(question or "", record["text"])
 
         combined.append({**record, "score": score})
 
     combined.sort(key=lambda item: item["score"], reverse=True)
     return combined
 
-def hybrid_search(question, n_results=5, alpha=0.5, collection_name="brsr_docs", document_id=None):
+def hybrid_search(question, n_results=5, alpha=0.5, collection_name="brsr_docs", document_id=None, use_structured_boost=None):
     records = get_all_chunks(collection_name, document_id)
     if not records:
         return []
@@ -121,5 +134,6 @@ def hybrid_search(question, n_results=5, alpha=0.5, collection_name="brsr_docs",
         records,
         question=question,
         alpha=alpha,
+        use_structured_boost=use_structured_boost,
     )
     return combined[:n_results]

@@ -1,3 +1,4 @@
+import argparse
 import sys
 import json
 import re
@@ -97,11 +98,37 @@ def first_relevant_rank(retrieved, keywords):
     return None
 
 
-def run():
+def parse_args(argv=None):
+    parser = argparse.ArgumentParser(
+        description="Evaluate retrieval and answers on a question set."
+    )
+    parser.add_argument("--dataset", default=str(DATASET),
+                        help="questions JSON (default: golden_questions.json)")
+    parser.add_argument("--document-id", default=None,
+                        help="only search this ingested document")
+    parser.add_argument("--no-structured-boost", action="store_true",
+                        help="turn off the targeted table rerank rule")
+    parser.add_argument("--output", default=None, help="results JSON path")
+    return parser.parse_args(argv)
+
+
+def run(argv=None):
+    args = parse_args(argv)
+    dataset_path = Path(args.dataset)
+    use_boost = not args.no_structured_boost
+    if args.output:
+        output = Path(args.output)
+    elif dataset_path.resolve() == DATASET.resolve() and use_boost:
+        output = OUTPUT
+    else:
+        suffix = "" if use_boost else "_no_boost"
+        output = RESULTS_DIR / f"results_{dataset_path.stem}{suffix}.json"
+    output.parent.mkdir(parents=True, exist_ok=True)
+
     print("Loading evaluation dataset...")
 
     golden = json.loads(
-        DATASET.read_text(encoding="utf-8")
+        dataset_path.read_text(encoding="utf-8")
     )
 
     # golden_questions.json contains metadata + a questions list
@@ -128,7 +155,8 @@ def run():
             question,
             n_results=5,
             alpha=0.5,
-            document_id=None,
+            document_id=args.document_id,
+            use_structured_boost=use_boost,
         )
 
         # Generate answer using retrieved context
@@ -309,11 +337,13 @@ def run():
     payload = {
         "dataset": golden.get("dataset"),
         "source": golden.get("source"),
+        "dataset_file": dataset_path.name,
+        "structured_boost": use_boost,
         "summary": summary,
         "results": results,
     }
 
-    OUTPUT.write_text(
+    output.write_text(
         json.dumps(
             payload,
             indent=2
@@ -338,7 +368,7 @@ def run():
 
     print()
     print(
-        f"Detailed results saved to: {OUTPUT}"
+        f"Detailed results saved to: {output}"
     )
 
 
