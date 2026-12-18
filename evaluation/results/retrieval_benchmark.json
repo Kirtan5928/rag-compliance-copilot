@@ -1,0 +1,2410 @@
+{
+  "dataset": "RIL BRSR FY 2024-25",
+  "dataset_file": "golden_questions.json",
+  "document_id": null,
+  "questions": 18,
+  "summary": {
+    "dense": {
+      "recall_at_5": 0.7778,
+      "mrr": 0.7222
+    },
+    "bm25": {
+      "recall_at_5": 0.9444,
+      "mrr": 0.8352
+    },
+    "hybrid_rrf": {
+      "recall_at_5": 0.9444,
+      "mrr": 0.8028
+    },
+    "hybrid_rrf_structured": {
+      "recall_at_5": 1.0,
+      "mrr": 0.8306
+    }
+  },
+  "runs": {
+    "dense": [
+      {
+        "id": "Q01",
+        "question": "What was the total energy consumed in FY 2024-25?",
+        "evidence_found": true,
+        "relevant_rank": 1,
+        "retrieved": [
+          {
+            "chunk_id": "c4c819fb88ae4ce897053f77930c3d84_p35_c0",
+            "page_start": 35,
+            "score": 0.549611
+          },
+          {
+            "chunk_id": "c4c819fb88ae4ce897053f77930c3d84_p37_c0",
+            "page_start": 37,
+            "score": 0.446697
+          },
+          {
+            "chunk_id": "c4c819fb88ae4ce897053f77930c3d84_p22_c1",
+            "page_start": 22,
+            "score": 0.412042
+          },
+          {
+            "chunk_id": "c4c819fb88ae4ce897053f77930c3d84_p21_c0",
+            "page_start": 21,
+            "score": 0.39547
+          },
+          {
+            "chunk_id": "c4c819fb88ae4ce897053f77930c3d84_p50_c0",
+            "page_start": 50,
+            "score": 0.387003
+          }
+        ]
+      },
+      {
+        "id": "Q02",
+        "question": "What was the total energy consumed from renewable sources in FY 2024-25?",
+        "evidence_found": true,
+        "relevant_rank": 1,
+        "retrieved": [
+          {
+            "chunk_id": "c4c819fb88ae4ce897053f77930c3d84_p35_c0",
+            "page_start": 35,
+            "score": 0.596391
+          },
+          {
+            "chunk_id": "c4c819fb88ae4ce897053f77930c3d84_p37_c0",
+            "page_start": 37,
+            "score": 0.483907
+          },
+          {
+            "chunk_id": "c4c819fb88ae4ce897053f77930c3d84_p22_c1",
+            "page_start": 22,
+            "score": 0.475043
+          },
+          {
+            "chunk_id": "c4c819fb88ae4ce897053f77930c3d84_p21_c0",
+            "page_start": 21,
+            "score": 0.402972
+          },
+          {
+            "chunk_id": "c4c819fb88ae4ce897053f77930c3d84_p39_c2",
+            "page_start": 39,
+            "score": 0.39968
+          }
+        ]
+      },
+      {
+        "id": "Q03",
+        "question": "What was the total energy consumed from non-renewable sources in FY 2024-25?",
+        "evidence_found": true,
+        "relevant_rank": 1,
+        "retrieved": [
+          {
+            "chunk_id": "c4c819fb88ae4ce897053f77930c3d84_p35_c0",
+            "page_start": 35,
+            "score": 0.573918
+          },
+          {
+            "chunk_id": "c4c819fb88ae4ce897053f77930c3d84_p37_c0",
+            "page_start": 37,
+            "score": 0.475272
+          },
+          {
+            "chunk_id": "c4c819fb88ae4ce897053f77930c3d84_p22_c1",
+            "page_start": 22,
+            "score": 0.455127
+          },
+          {
+            "chunk_id": "c4c819fb88ae4ce897053f77930c3d84_p21_c0",
+            "page_start": 21,
+            "score": 0.404002
+          },
+          {
+            "chunk_id": "c4c819fb88ae4ce897053f77930c3d84_p39_c2",
+            "page_start": 39,
+            "score": 0.383754
+          }
+        ]
+      },
+      {
+        "id": "Q04",
+        "question": "What was total electricity consumption from renewable sources in FY 2024-25?",
+        "evidence_found": true,
+        "relevant_rank": 1,
+        "retrieved": [
+          {
+            "chunk_id": "c4c819fb88ae4ce897053f77930c3d84_p35_c0",
+            "page_start": 35,
+            "score": 0.615296
+          },
+          {
+            "chunk_id": "c4c819fb88ae4ce897053f77930c3d84_p37_c0",
+            "page_start": 37,
+            "score": 0.469205
+          },
+          {
+            "chunk_id": "c4c819fb88ae4ce897053f77930c3d84_p22_c1",
+            "page_start": 22,
+            "score": 0.458656
+          },
+          {
+            "chunk_id": "c4c819fb88ae4ce897053f77930c3d84_p39_c2",
+            "page_start": 39,
+            "score": 0.414483
+          },
+          {
+            "chunk_id": "c4c819fb88ae4ce897053f77930c3d84_p21_c0",
+            "page_start": 21,
+            "score": 0.405562
+          }
+        ]
+      },
+      {
+        "id": "Q05",
+        "question": "What was the energy intensity per rupee of turnover in FY 2024-25?",
+        "evidence_found": true,
+        "relevant_rank": 1,
+        "retrieved": [
+          {
+            "chunk_id": "c4c819fb88ae4ce897053f77930c3d84_p35_c0",
+            "page_start": 35,
+            "score": 0.560913
+          },
+          {
+            "chunk_id": "c4c819fb88ae4ce897053f77930c3d84_p50_c0",
+            "page_start": 50,
+            "score": 0.444384
+          },
+          {
+            "chunk_id": "c4c819fb88ae4ce897053f77930c3d84_p37_c0",
+            "page_start": 37,
+            "score": 0.40139
+          },
+          {
+            "chunk_id": "c4c819fb88ae4ce897053f77930c3d84_p49_c1",
+            "page_start": 49,
+            "score": 0.388726
+          },
+          {
+            "chunk_id": "c4c819fb88ae4ce897053f77930c3d84_p39_c2",
+            "page_start": 39,
+            "score": 0.387531
+          }
+        ]
+      },
+      {
+        "id": "Q06",
+        "question": "What was the total energy consumed in FY 2023-24?",
+        "evidence_found": true,
+        "relevant_rank": 1,
+        "retrieved": [
+          {
+            "chunk_id": "c4c819fb88ae4ce897053f77930c3d84_p35_c0",
+            "page_start": 35,
+            "score": 0.539581
+          },
+          {
+            "chunk_id": "c4c819fb88ae4ce897053f77930c3d84_p37_c0",
+            "page_start": 37,
+            "score": 0.444023
+          },
+          {
+            "chunk_id": "c4c819fb88ae4ce897053f77930c3d84_p50_c0",
+            "page_start": 50,
+            "score": 0.418049
+          },
+          {
+            "chunk_id": "c4c819fb88ae4ce897053f77930c3d84_p22_c1",
+            "page_start": 22,
+            "score": 0.406437
+          },
+          {
+            "chunk_id": "c4c819fb88ae4ce897053f77930c3d84_p21_c0",
+            "page_start": 21,
+            "score": 0.396738
+          }
+        ]
+      },
+      {
+        "id": "Q07",
+        "question": "What was the total volume of water withdrawal in FY 2024-25?",
+        "evidence_found": false,
+        "relevant_rank": null,
+        "retrieved": [
+          {
+            "chunk_id": "c4c819fb88ae4ce897053f77930c3d84_p36_c0",
+            "page_start": 36,
+            "score": 0.618699
+          },
+          {
+            "chunk_id": "c4c819fb88ae4ce897053f77930c3d84_p38_c1",
+            "page_start": 38,
+            "score": 0.371024
+          },
+          {
+            "chunk_id": "c4c819fb88ae4ce897053f77930c3d84_p12_c1",
+            "page_start": 12,
+            "score": 0.367767
+          },
+          {
+            "chunk_id": "c4c819fb88ae4ce897053f77930c3d84_p37_c0",
+            "page_start": 37,
+            "score": 0.285522
+          },
+          {
+            "chunk_id": "c4c819fb88ae4ce897053f77930c3d84_p4_c1",
+            "page_start": 4,
+            "score": 0.280277
+          }
+        ]
+      },
+      {
+        "id": "Q08",
+        "question": "What was the total volume of water consumption in FY 2024-25?",
+        "evidence_found": true,
+        "relevant_rank": 2,
+        "retrieved": [
+          {
+            "chunk_id": "c4c819fb88ae4ce897053f77930c3d84_p36_c0",
+            "page_start": 36,
+            "score": 0.451046
+          },
+          {
+            "chunk_id": "c4c819fb88ae4ce897053f77930c3d84_p35_c0",
+            "page_start": 35,
+            "score": 0.356223
+          },
+          {
+            "chunk_id": "c4c819fb88ae4ce897053f77930c3d84_p38_c1",
+            "page_start": 38,
+            "score": 0.341582
+          },
+          {
+            "chunk_id": "c4c819fb88ae4ce897053f77930c3d84_p37_c0",
+            "page_start": 37,
+            "score": 0.324524
+          },
+          {
+            "chunk_id": "c4c819fb88ae4ce897053f77930c3d84_p50_c0",
+            "page_start": 50,
+            "score": 0.314948
+          }
+        ]
+      },
+      {
+        "id": "Q09",
+        "question": "How much surface water was withdrawn in FY 2024-25?",
+        "evidence_found": false,
+        "relevant_rank": null,
+        "retrieved": [
+          {
+            "chunk_id": "c4c819fb88ae4ce897053f77930c3d84_p36_c0",
+            "page_start": 36,
+            "score": 0.672548
+          },
+          {
+            "chunk_id": "c4c819fb88ae4ce897053f77930c3d84_p38_c1",
+            "page_start": 38,
+            "score": 0.420958
+          },
+          {
+            "chunk_id": "c4c819fb88ae4ce897053f77930c3d84_p12_c1",
+            "page_start": 12,
+            "score": 0.384772
+          },
+          {
+            "chunk_id": "c4c819fb88ae4ce897053f77930c3d84_p37_c0",
+            "page_start": 37,
+            "score": 0.313805
+          },
+          {
+            "chunk_id": "c4c819fb88ae4ce897053f77930c3d84_p4_c1",
+            "page_start": 4,
+            "score": 0.279599
+          }
+        ]
+      },
+      {
+        "id": "Q10",
+        "question": "What was the water intensity per rupee of turnover in FY 2024-25?",
+        "evidence_found": true,
+        "relevant_rank": 2,
+        "retrieved": [
+          {
+            "chunk_id": "c4c819fb88ae4ce897053f77930c3d84_p36_c0",
+            "page_start": 36,
+            "score": 0.50825
+          },
+          {
+            "chunk_id": "c4c819fb88ae4ce897053f77930c3d84_p35_c0",
+            "page_start": 35,
+            "score": 0.4469
+          },
+          {
+            "chunk_id": "c4c819fb88ae4ce897053f77930c3d84_p38_c1",
+            "page_start": 38,
+            "score": 0.400372
+          },
+          {
+            "chunk_id": "c4c819fb88ae4ce897053f77930c3d84_p50_c0",
+            "page_start": 50,
+            "score": 0.389961
+          },
+          {
+            "chunk_id": "c4c819fb88ae4ce897053f77930c3d84_p35_c1",
+            "page_start": 35,
+            "score": 0.375627
+          }
+        ]
+      },
+      {
+        "id": "Q11",
+        "question": "What were total Scope 1 emissions in FY 2024-25?",
+        "evidence_found": true,
+        "relevant_rank": 1,
+        "retrieved": [
+          {
+            "chunk_id": "c4c819fb88ae4ce897053f77930c3d84_p36_c1",
+            "page_start": 36,
+            "score": 0.541228
+          },
+          {
+            "chunk_id": "c4c819fb88ae4ce897053f77930c3d84_p50_c0",
+            "page_start": 50,
+            "score": 0.50282
+          },
+          {
+            "chunk_id": "c4c819fb88ae4ce897053f77930c3d84_p37_c0",
+            "page_start": 37,
+            "score": 0.497931
+          },
+          {
+            "chunk_id": "c4c819fb88ae4ce897053f77930c3d84_p38_c1",
+            "page_start": 38,
+            "score": 0.441411
+          },
+          {
+            "chunk_id": "c4c819fb88ae4ce897053f77930c3d84_p39_c2",
+            "page_start": 39,
+            "score": 0.426385
+          }
+        ]
+      },
+      {
+        "id": "Q12",
+        "question": "What were total Scope 2 emissions in FY 2024-25?",
+        "evidence_found": true,
+        "relevant_rank": 1,
+        "retrieved": [
+          {
+            "chunk_id": "c4c819fb88ae4ce897053f77930c3d84_p36_c1",
+            "page_start": 36,
+            "score": 0.55084
+          },
+          {
+            "chunk_id": "c4c819fb88ae4ce897053f77930c3d84_p37_c0",
+            "page_start": 37,
+            "score": 0.511932
+          },
+          {
+            "chunk_id": "c4c819fb88ae4ce897053f77930c3d84_p50_c0",
+            "page_start": 50,
+            "score": 0.492588
+          },
+          {
+            "chunk_id": "c4c819fb88ae4ce897053f77930c3d84_p38_c1",
+            "page_start": 38,
+            "score": 0.452828
+          },
+          {
+            "chunk_id": "c4c819fb88ae4ce897053f77930c3d84_p39_c2",
+            "page_start": 39,
+            "score": 0.423174
+          }
+        ]
+      },
+      {
+        "id": "Q13",
+        "question": "What were the VOC emissions in FY 2024-25?",
+        "evidence_found": false,
+        "relevant_rank": null,
+        "retrieved": [
+          {
+            "chunk_id": "c4c819fb88ae4ce897053f77930c3d84_p36_c1",
+            "page_start": 36,
+            "score": 0.453119
+          },
+          {
+            "chunk_id": "c4c819fb88ae4ce897053f77930c3d84_p37_c0",
+            "page_start": 37,
+            "score": 0.448606
+          },
+          {
+            "chunk_id": "c4c819fb88ae4ce897053f77930c3d84_p38_c1",
+            "page_start": 38,
+            "score": 0.38127
+          },
+          {
+            "chunk_id": "c4c819fb88ae4ce897053f77930c3d84_p50_c0",
+            "page_start": 50,
+            "score": 0.372283
+          },
+          {
+            "chunk_id": "c4c819fb88ae4ce897053f77930c3d84_p22_c0",
+            "page_start": 22,
+            "score": 0.351817
+          }
+        ]
+      },
+      {
+        "id": "Q14",
+        "question": "What was the total waste generated in FY 2024-25?",
+        "evidence_found": true,
+        "relevant_rank": 1,
+        "retrieved": [
+          {
+            "chunk_id": "c4c819fb88ae4ce897053f77930c3d84_p37_c1",
+            "page_start": 37,
+            "score": 0.553739
+          },
+          {
+            "chunk_id": "c4c819fb88ae4ce897053f77930c3d84_p37_c0",
+            "page_start": 37,
+            "score": 0.523649
+          },
+          {
+            "chunk_id": "c4c819fb88ae4ce897053f77930c3d84_p21_c0",
+            "page_start": 21,
+            "score": 0.484349
+          },
+          {
+            "chunk_id": "c4c819fb88ae4ce897053f77930c3d84_p50_c0",
+            "page_start": 50,
+            "score": 0.478374
+          },
+          {
+            "chunk_id": "c4c819fb88ae4ce897053f77930c3d84_p13_c0",
+            "page_start": 13,
+            "score": 0.453112
+          }
+        ]
+      },
+      {
+        "id": "Q15",
+        "question": "How much waste was recovered in FY 2024-25?",
+        "evidence_found": true,
+        "relevant_rank": 1,
+        "retrieved": [
+          {
+            "chunk_id": "c4c819fb88ae4ce897053f77930c3d84_p37_c1",
+            "page_start": 37,
+            "score": 0.524741
+          },
+          {
+            "chunk_id": "c4c819fb88ae4ce897053f77930c3d84_p37_c0",
+            "page_start": 37,
+            "score": 0.47558
+          },
+          {
+            "chunk_id": "c4c819fb88ae4ce897053f77930c3d84_p13_c0",
+            "page_start": 13,
+            "score": 0.453246
+          },
+          {
+            "chunk_id": "c4c819fb88ae4ce897053f77930c3d84_p21_c0",
+            "page_start": 21,
+            "score": 0.444917
+          },
+          {
+            "chunk_id": "c4c819fb88ae4ce897053f77930c3d84_p50_c0",
+            "page_start": 50,
+            "score": 0.437676
+          }
+        ]
+      },
+      {
+        "id": "Q16",
+        "question": "How much waste was disposed in FY 2024-25?",
+        "evidence_found": true,
+        "relevant_rank": 1,
+        "retrieved": [
+          {
+            "chunk_id": "c4c819fb88ae4ce897053f77930c3d84_p37_c1",
+            "page_start": 37,
+            "score": 0.606831
+          },
+          {
+            "chunk_id": "c4c819fb88ae4ce897053f77930c3d84_p37_c0",
+            "page_start": 37,
+            "score": 0.507166
+          },
+          {
+            "chunk_id": "c4c819fb88ae4ce897053f77930c3d84_p50_c0",
+            "page_start": 50,
+            "score": 0.48489
+          },
+          {
+            "chunk_id": "c4c819fb88ae4ce897053f77930c3d84_p13_c0",
+            "page_start": 13,
+            "score": 0.482375
+          },
+          {
+            "chunk_id": "c4c819fb88ae4ce897053f77930c3d84_p21_c0",
+            "page_start": 21,
+            "score": 0.441597
+          }
+        ]
+      },
+      {
+        "id": "Q17",
+        "question": "How many total employees were reported at the end of FY 2024-25?",
+        "evidence_found": true,
+        "relevant_rank": 1,
+        "retrieved": [
+          {
+            "chunk_id": "c4c819fb88ae4ce897053f77930c3d84_p25_c0",
+            "page_start": 25,
+            "score": 0.506003
+          },
+          {
+            "chunk_id": "c4c819fb88ae4ce897053f77930c3d84_p5_c1",
+            "page_start": 5,
+            "score": 0.450649
+          },
+          {
+            "chunk_id": "c4c819fb88ae4ce897053f77930c3d84_p39_c2",
+            "page_start": 39,
+            "score": 0.417393
+          },
+          {
+            "chunk_id": "c4c819fb88ae4ce897053f77930c3d84_p49_c1",
+            "page_start": 49,
+            "score": 0.416154
+          },
+          {
+            "chunk_id": "c4c819fb88ae4ce897053f77930c3d84_p24_c0",
+            "page_start": 24,
+            "score": 0.370712
+          }
+        ]
+      },
+      {
+        "id": "Q18",
+        "question": "What percentage of the Board of Directors were female?",
+        "evidence_found": false,
+        "relevant_rank": null,
+        "retrieved": [
+          {
+            "chunk_id": "c4c819fb88ae4ce897053f77930c3d84_p32_c1",
+            "page_start": 32,
+            "score": 0.452943
+          },
+          {
+            "chunk_id": "c4c819fb88ae4ce897053f77930c3d84_p16_c2",
+            "page_start": 16,
+            "score": 0.297653
+          },
+          {
+            "chunk_id": "c4c819fb88ae4ce897053f77930c3d84_p25_c0",
+            "page_start": 25,
+            "score": 0.286363
+          },
+          {
+            "chunk_id": "c4c819fb88ae4ce897053f77930c3d84_p6_c0",
+            "page_start": 6,
+            "score": 0.285752
+          },
+          {
+            "chunk_id": "c4c819fb88ae4ce897053f77930c3d84_p49_c1",
+            "page_start": 49,
+            "score": 0.278516
+          }
+        ]
+      }
+    ],
+    "bm25": [
+      {
+        "id": "Q01",
+        "question": "What was the total energy consumed in FY 2024-25?",
+        "evidence_found": true,
+        "relevant_rank": 1,
+        "retrieved": [
+          {
+            "chunk_id": "c4c819fb88ae4ce897053f77930c3d84_p35_c0",
+            "page_start": 35,
+            "score": 14.336846
+          },
+          {
+            "chunk_id": "c4c819fb88ae4ce897053f77930c3d84_p49_c1",
+            "page_start": 49,
+            "score": 11.929671
+          },
+          {
+            "chunk_id": "c4c819fb88ae4ce897053f77930c3d84_p38_c0",
+            "page_start": 38,
+            "score": 9.808081
+          },
+          {
+            "chunk_id": "c4c819fb88ae4ce897053f77930c3d84_p34_c0",
+            "page_start": 34,
+            "score": 9.708194
+          },
+          {
+            "chunk_id": "c4c819fb88ae4ce897053f77930c3d84_p4_c1",
+            "page_start": 4,
+            "score": 9.565419
+          }
+        ]
+      },
+      {
+        "id": "Q02",
+        "question": "What was the total energy consumed from renewable sources in FY 2024-25?",
+        "evidence_found": true,
+        "relevant_rank": 1,
+        "retrieved": [
+          {
+            "chunk_id": "c4c819fb88ae4ce897053f77930c3d84_p35_c0",
+            "page_start": 35,
+            "score": 23.853327
+          },
+          {
+            "chunk_id": "c4c819fb88ae4ce897053f77930c3d84_p49_c1",
+            "page_start": 49,
+            "score": 20.152466
+          },
+          {
+            "chunk_id": "c4c819fb88ae4ce897053f77930c3d84_p12_c0",
+            "page_start": 12,
+            "score": 14.708937
+          },
+          {
+            "chunk_id": "c4c819fb88ae4ce897053f77930c3d84_p22_c1",
+            "page_start": 22,
+            "score": 12.324397
+          },
+          {
+            "chunk_id": "c4c819fb88ae4ce897053f77930c3d84_p16_c1",
+            "page_start": 16,
+            "score": 11.921139
+          }
+        ]
+      },
+      {
+        "id": "Q03",
+        "question": "What was the total energy consumed from non-renewable sources in FY 2024-25?",
+        "evidence_found": true,
+        "relevant_rank": 1,
+        "retrieved": [
+          {
+            "chunk_id": "c4c819fb88ae4ce897053f77930c3d84_p35_c0",
+            "page_start": 35,
+            "score": 25.284473
+          },
+          {
+            "chunk_id": "c4c819fb88ae4ce897053f77930c3d84_p49_c1",
+            "page_start": 49,
+            "score": 20.132566
+          },
+          {
+            "chunk_id": "c4c819fb88ae4ce897053f77930c3d84_p12_c0",
+            "page_start": 12,
+            "score": 11.684751
+          },
+          {
+            "chunk_id": "c4c819fb88ae4ce897053f77930c3d84_p38_c0",
+            "page_start": 38,
+            "score": 9.808081
+          },
+          {
+            "chunk_id": "c4c819fb88ae4ce897053f77930c3d84_p34_c0",
+            "page_start": 34,
+            "score": 9.708194
+          }
+        ]
+      },
+      {
+        "id": "Q04",
+        "question": "What was total electricity consumption from renewable sources in FY 2024-25?",
+        "evidence_found": true,
+        "relevant_rank": 1,
+        "retrieved": [
+          {
+            "chunk_id": "c4c819fb88ae4ce897053f77930c3d84_p35_c0",
+            "page_start": 35,
+            "score": 24.22785
+          },
+          {
+            "chunk_id": "c4c819fb88ae4ce897053f77930c3d84_p49_c1",
+            "page_start": 49,
+            "score": 14.127243
+          },
+          {
+            "chunk_id": "c4c819fb88ae4ce897053f77930c3d84_p12_c0",
+            "page_start": 12,
+            "score": 9.68219
+          },
+          {
+            "chunk_id": "c4c819fb88ae4ce897053f77930c3d84_p38_c0",
+            "page_start": 38,
+            "score": 8.749406
+          },
+          {
+            "chunk_id": "c4c819fb88ae4ce897053f77930c3d84_p4_c1",
+            "page_start": 4,
+            "score": 7.588145
+          }
+        ]
+      },
+      {
+        "id": "Q05",
+        "question": "What was the energy intensity per rupee of turnover in FY 2024-25?",
+        "evidence_found": true,
+        "relevant_rank": 1,
+        "retrieved": [
+          {
+            "chunk_id": "c4c819fb88ae4ce897053f77930c3d84_p35_c0",
+            "page_start": 35,
+            "score": 24.76231
+          },
+          {
+            "chunk_id": "c4c819fb88ae4ce897053f77930c3d84_p49_c1",
+            "page_start": 49,
+            "score": 21.15832
+          },
+          {
+            "chunk_id": "c4c819fb88ae4ce897053f77930c3d84_p37_c0",
+            "page_start": 37,
+            "score": 20.222841
+          },
+          {
+            "chunk_id": "c4c819fb88ae4ce897053f77930c3d84_p50_c0",
+            "page_start": 50,
+            "score": 20.05444
+          },
+          {
+            "chunk_id": "c4c819fb88ae4ce897053f77930c3d84_p36_c1",
+            "page_start": 36,
+            "score": 19.076628
+          }
+        ]
+      },
+      {
+        "id": "Q06",
+        "question": "What was the total energy consumed in FY 2023-24?",
+        "evidence_found": true,
+        "relevant_rank": 1,
+        "retrieved": [
+          {
+            "chunk_id": "c4c819fb88ae4ce897053f77930c3d84_p35_c0",
+            "page_start": 35,
+            "score": 14.336846
+          },
+          {
+            "chunk_id": "c4c819fb88ae4ce897053f77930c3d84_p49_c1",
+            "page_start": 49,
+            "score": 11.929671
+          },
+          {
+            "chunk_id": "c4c819fb88ae4ce897053f77930c3d84_p38_c0",
+            "page_start": 38,
+            "score": 9.808081
+          },
+          {
+            "chunk_id": "c4c819fb88ae4ce897053f77930c3d84_p34_c0",
+            "page_start": 34,
+            "score": 9.708194
+          },
+          {
+            "chunk_id": "c4c819fb88ae4ce897053f77930c3d84_p4_c1",
+            "page_start": 4,
+            "score": 9.565419
+          }
+        ]
+      },
+      {
+        "id": "Q07",
+        "question": "What was the total volume of water withdrawal in FY 2024-25?",
+        "evidence_found": true,
+        "relevant_rank": 2,
+        "retrieved": [
+          {
+            "chunk_id": "c4c819fb88ae4ce897053f77930c3d84_p38_c0",
+            "page_start": 38,
+            "score": 21.539837
+          },
+          {
+            "chunk_id": "c4c819fb88ae4ce897053f77930c3d84_p35_c0",
+            "page_start": 35,
+            "score": 20.629991
+          },
+          {
+            "chunk_id": "c4c819fb88ae4ce897053f77930c3d84_p49_c1",
+            "page_start": 49,
+            "score": 19.180484
+          },
+          {
+            "chunk_id": "c4c819fb88ae4ce897053f77930c3d84_p12_c1",
+            "page_start": 12,
+            "score": 12.026856
+          },
+          {
+            "chunk_id": "c4c819fb88ae4ce897053f77930c3d84_p4_c1",
+            "page_start": 4,
+            "score": 11.747523
+          }
+        ]
+      },
+      {
+        "id": "Q08",
+        "question": "What was the total volume of water consumption in FY 2024-25?",
+        "evidence_found": true,
+        "relevant_rank": 1,
+        "retrieved": [
+          {
+            "chunk_id": "c4c819fb88ae4ce897053f77930c3d84_p35_c0",
+            "page_start": 35,
+            "score": 21.634187
+          },
+          {
+            "chunk_id": "c4c819fb88ae4ce897053f77930c3d84_p38_c0",
+            "page_start": 38,
+            "score": 21.267714
+          },
+          {
+            "chunk_id": "c4c819fb88ae4ce897053f77930c3d84_p49_c1",
+            "page_start": 49,
+            "score": 18.356265
+          },
+          {
+            "chunk_id": "c4c819fb88ae4ce897053f77930c3d84_p36_c0",
+            "page_start": 36,
+            "score": 13.551367
+          },
+          {
+            "chunk_id": "c4c819fb88ae4ce897053f77930c3d84_p4_c1",
+            "page_start": 4,
+            "score": 11.747523
+          }
+        ]
+      },
+      {
+        "id": "Q09",
+        "question": "How much surface water was withdrawn in FY 2024-25?",
+        "evidence_found": true,
+        "relevant_rank": 3,
+        "retrieved": [
+          {
+            "chunk_id": "c4c819fb88ae4ce897053f77930c3d84_p38_c0",
+            "page_start": 38,
+            "score": 11.994704
+          },
+          {
+            "chunk_id": "c4c819fb88ae4ce897053f77930c3d84_p36_c0",
+            "page_start": 36,
+            "score": 10.414022
+          },
+          {
+            "chunk_id": "c4c819fb88ae4ce897053f77930c3d84_p35_c0",
+            "page_start": 35,
+            "score": 9.41354
+          },
+          {
+            "chunk_id": "c4c819fb88ae4ce897053f77930c3d84_p35_c1",
+            "page_start": 35,
+            "score": 7.27939
+          },
+          {
+            "chunk_id": "c4c819fb88ae4ce897053f77930c3d84_p49_c1",
+            "page_start": 49,
+            "score": 7.056816
+          }
+        ]
+      },
+      {
+        "id": "Q10",
+        "question": "What was the water intensity per rupee of turnover in FY 2024-25?",
+        "evidence_found": true,
+        "relevant_rank": 1,
+        "retrieved": [
+          {
+            "chunk_id": "c4c819fb88ae4ce897053f77930c3d84_p35_c0",
+            "page_start": 35,
+            "score": 25.572434
+          },
+          {
+            "chunk_id": "c4c819fb88ae4ce897053f77930c3d84_p49_c1",
+            "page_start": 49,
+            "score": 22.11364
+          },
+          {
+            "chunk_id": "c4c819fb88ae4ce897053f77930c3d84_p38_c0",
+            "page_start": 38,
+            "score": 20.874887
+          },
+          {
+            "chunk_id": "c4c819fb88ae4ce897053f77930c3d84_p36_c1",
+            "page_start": 36,
+            "score": 19.076628
+          },
+          {
+            "chunk_id": "c4c819fb88ae4ce897053f77930c3d84_p50_c0",
+            "page_start": 50,
+            "score": 18.844173
+          }
+        ]
+      },
+      {
+        "id": "Q11",
+        "question": "What were total Scope 1 emissions in FY 2024-25?",
+        "evidence_found": true,
+        "relevant_rank": 1,
+        "retrieved": [
+          {
+            "chunk_id": "c4c819fb88ae4ce897053f77930c3d84_p36_c1",
+            "page_start": 36,
+            "score": 14.753885
+          },
+          {
+            "chunk_id": "c4c819fb88ae4ce897053f77930c3d84_p50_c0",
+            "page_start": 50,
+            "score": 12.004526
+          },
+          {
+            "chunk_id": "c4c819fb88ae4ce897053f77930c3d84_p37_c0",
+            "page_start": 37,
+            "score": 9.137472
+          },
+          {
+            "chunk_id": "c4c819fb88ae4ce897053f77930c3d84_p38_c1",
+            "page_start": 38,
+            "score": 8.309197
+          },
+          {
+            "chunk_id": "c4c819fb88ae4ce897053f77930c3d84_p22_c1",
+            "page_start": 22,
+            "score": 8.105893
+          }
+        ]
+      },
+      {
+        "id": "Q12",
+        "question": "What were total Scope 2 emissions in FY 2024-25?",
+        "evidence_found": true,
+        "relevant_rank": 1,
+        "retrieved": [
+          {
+            "chunk_id": "c4c819fb88ae4ce897053f77930c3d84_p36_c1",
+            "page_start": 36,
+            "score": 15.395353
+          },
+          {
+            "chunk_id": "c4c819fb88ae4ce897053f77930c3d84_p50_c0",
+            "page_start": 50,
+            "score": 12.640493
+          },
+          {
+            "chunk_id": "c4c819fb88ae4ce897053f77930c3d84_p4_c1",
+            "page_start": 4,
+            "score": 9.489486
+          },
+          {
+            "chunk_id": "c4c819fb88ae4ce897053f77930c3d84_p37_c0",
+            "page_start": 37,
+            "score": 9.389518
+          },
+          {
+            "chunk_id": "c4c819fb88ae4ce897053f77930c3d84_p22_c1",
+            "page_start": 22,
+            "score": 9.100176
+          }
+        ]
+      },
+      {
+        "id": "Q13",
+        "question": "What were the VOC emissions in FY 2024-25?",
+        "evidence_found": true,
+        "relevant_rank": 1,
+        "retrieved": [
+          {
+            "chunk_id": "c4c819fb88ae4ce897053f77930c3d84_p36_c0",
+            "page_start": 36,
+            "score": 11.524181
+          },
+          {
+            "chunk_id": "c4c819fb88ae4ce897053f77930c3d84_p22_c1",
+            "page_start": 22,
+            "score": 9.063439
+          },
+          {
+            "chunk_id": "c4c819fb88ae4ce897053f77930c3d84_p36_c1",
+            "page_start": 36,
+            "score": 8.733445
+          },
+          {
+            "chunk_id": "c4c819fb88ae4ce897053f77930c3d84_p4_c1",
+            "page_start": 4,
+            "score": 8.219017
+          },
+          {
+            "chunk_id": "c4c819fb88ae4ce897053f77930c3d84_p39_c1",
+            "page_start": 39,
+            "score": 8.179933
+          }
+        ]
+      },
+      {
+        "id": "Q14",
+        "question": "What was the total waste generated in FY 2024-25?",
+        "evidence_found": true,
+        "relevant_rank": 1,
+        "retrieved": [
+          {
+            "chunk_id": "c4c819fb88ae4ce897053f77930c3d84_p37_c1",
+            "page_start": 37,
+            "score": 13.997245
+          },
+          {
+            "chunk_id": "c4c819fb88ae4ce897053f77930c3d84_p37_c0",
+            "page_start": 37,
+            "score": 13.853377
+          },
+          {
+            "chunk_id": "c4c819fb88ae4ce897053f77930c3d84_p22_c0",
+            "page_start": 22,
+            "score": 12.111535
+          },
+          {
+            "chunk_id": "c4c819fb88ae4ce897053f77930c3d84_p50_c0",
+            "page_start": 50,
+            "score": 11.583628
+          },
+          {
+            "chunk_id": "c4c819fb88ae4ce897053f77930c3d84_p39_c0",
+            "page_start": 39,
+            "score": 10.873084
+          }
+        ]
+      },
+      {
+        "id": "Q15",
+        "question": "How much waste was recovered in FY 2024-25?",
+        "evidence_found": true,
+        "relevant_rank": 1,
+        "retrieved": [
+          {
+            "chunk_id": "c4c819fb88ae4ce897053f77930c3d84_p37_c0",
+            "page_start": 37,
+            "score": 11.588274
+          },
+          {
+            "chunk_id": "c4c819fb88ae4ce897053f77930c3d84_p37_c1",
+            "page_start": 37,
+            "score": 9.619264
+          },
+          {
+            "chunk_id": "c4c819fb88ae4ce897053f77930c3d84_p50_c0",
+            "page_start": 50,
+            "score": 7.68089
+          },
+          {
+            "chunk_id": "c4c819fb88ae4ce897053f77930c3d84_p22_c0",
+            "page_start": 22,
+            "score": 6.713788
+          },
+          {
+            "chunk_id": "c4c819fb88ae4ce897053f77930c3d84_p39_c0",
+            "page_start": 39,
+            "score": 6.481451
+          }
+        ]
+      },
+      {
+        "id": "Q16",
+        "question": "How much waste was disposed in FY 2024-25?",
+        "evidence_found": true,
+        "relevant_rank": 1,
+        "retrieved": [
+          {
+            "chunk_id": "c4c819fb88ae4ce897053f77930c3d84_p37_c1",
+            "page_start": 37,
+            "score": 12.702111
+          },
+          {
+            "chunk_id": "c4c819fb88ae4ce897053f77930c3d84_p37_c0",
+            "page_start": 37,
+            "score": 11.190005
+          },
+          {
+            "chunk_id": "c4c819fb88ae4ce897053f77930c3d84_p22_c1",
+            "page_start": 22,
+            "score": 9.831369
+          },
+          {
+            "chunk_id": "c4c819fb88ae4ce897053f77930c3d84_p50_c0",
+            "page_start": 50,
+            "score": 7.457477
+          },
+          {
+            "chunk_id": "c4c819fb88ae4ce897053f77930c3d84_p22_c0",
+            "page_start": 22,
+            "score": 6.713788
+          }
+        ]
+      },
+      {
+        "id": "Q17",
+        "question": "How many total employees were reported at the end of FY 2024-25?",
+        "evidence_found": false,
+        "relevant_rank": null,
+        "retrieved": [
+          {
+            "chunk_id": "c4c819fb88ae4ce897053f77930c3d84_p33_c0",
+            "page_start": 33,
+            "score": 13.752314
+          },
+          {
+            "chunk_id": "c4c819fb88ae4ce897053f77930c3d84_p39_c1",
+            "page_start": 39,
+            "score": 12.572157
+          },
+          {
+            "chunk_id": "c4c819fb88ae4ce897053f77930c3d84_p24_c1",
+            "page_start": 24,
+            "score": 11.458688
+          },
+          {
+            "chunk_id": "c4c819fb88ae4ce897053f77930c3d84_p22_c1",
+            "page_start": 22,
+            "score": 10.369468
+          },
+          {
+            "chunk_id": "c4c819fb88ae4ce897053f77930c3d84_p22_c0",
+            "page_start": 22,
+            "score": 9.818794
+          }
+        ]
+      },
+      {
+        "id": "Q18",
+        "question": "What percentage of the Board of Directors were female?",
+        "evidence_found": true,
+        "relevant_rank": 5,
+        "retrieved": [
+          {
+            "chunk_id": "c4c819fb88ae4ce897053f77930c3d84_p19_c1",
+            "page_start": 19,
+            "score": 17.197667
+          },
+          {
+            "chunk_id": "c4c819fb88ae4ce897053f77930c3d84_p16_c2",
+            "page_start": 16,
+            "score": 14.592889
+          },
+          {
+            "chunk_id": "c4c819fb88ae4ce897053f77930c3d84_p18_c0",
+            "page_start": 18,
+            "score": 13.751522
+          },
+          {
+            "chunk_id": "c4c819fb88ae4ce897053f77930c3d84_p32_c1",
+            "page_start": 32,
+            "score": 13.320169
+          },
+          {
+            "chunk_id": "c4c819fb88ae4ce897053f77930c3d84_p5_c0",
+            "page_start": 5,
+            "score": 13.075506
+          }
+        ]
+      }
+    ],
+    "hybrid_rrf": [
+      {
+        "id": "Q01",
+        "question": "What was the total energy consumed in FY 2024-25?",
+        "evidence_found": true,
+        "relevant_rank": 1,
+        "retrieved": [
+          {
+            "chunk_id": "c4c819fb88ae4ce897053f77930c3d84_p35_c0",
+            "page_start": 35,
+            "score": 0.016393
+          },
+          {
+            "chunk_id": "c4c819fb88ae4ce897053f77930c3d84_p22_c1",
+            "page_start": 22,
+            "score": 0.015399
+          },
+          {
+            "chunk_id": "c4c819fb88ae4ce897053f77930c3d84_p49_c1",
+            "page_start": 49,
+            "score": 0.015207
+          },
+          {
+            "chunk_id": "c4c819fb88ae4ce897053f77930c3d84_p37_c0",
+            "page_start": 37,
+            "score": 0.015107
+          },
+          {
+            "chunk_id": "c4c819fb88ae4ce897053f77930c3d84_p21_c0",
+            "page_start": 21,
+            "score": 0.015059
+          }
+        ]
+      },
+      {
+        "id": "Q02",
+        "question": "What was the total energy consumed from renewable sources in FY 2024-25?",
+        "evidence_found": true,
+        "relevant_rank": 1,
+        "retrieved": [
+          {
+            "chunk_id": "c4c819fb88ae4ce897053f77930c3d84_p35_c0",
+            "page_start": 35,
+            "score": 0.016393
+          },
+          {
+            "chunk_id": "c4c819fb88ae4ce897053f77930c3d84_p22_c1",
+            "page_start": 22,
+            "score": 0.015749
+          },
+          {
+            "chunk_id": "c4c819fb88ae4ce897053f77930c3d84_p37_c0",
+            "page_start": 37,
+            "score": 0.015527
+          },
+          {
+            "chunk_id": "c4c819fb88ae4ce897053f77930c3d84_p12_c0",
+            "page_start": 12,
+            "score": 0.015079
+          },
+          {
+            "chunk_id": "c4c819fb88ae4ce897053f77930c3d84_p16_c1",
+            "page_start": 16,
+            "score": 0.015045
+          }
+        ]
+      },
+      {
+        "id": "Q03",
+        "question": "What was the total energy consumed from non-renewable sources in FY 2024-25?",
+        "evidence_found": true,
+        "relevant_rank": 1,
+        "retrieved": [
+          {
+            "chunk_id": "c4c819fb88ae4ce897053f77930c3d84_p35_c0",
+            "page_start": 35,
+            "score": 0.016393
+          },
+          {
+            "chunk_id": "c4c819fb88ae4ce897053f77930c3d84_p22_c1",
+            "page_start": 22,
+            "score": 0.015289
+          },
+          {
+            "chunk_id": "c4c819fb88ae4ce897053f77930c3d84_p4_c1",
+            "page_start": 4,
+            "score": 0.015152
+          },
+          {
+            "chunk_id": "c4c819fb88ae4ce897053f77930c3d84_p12_c0",
+            "page_start": 12,
+            "score": 0.015079
+          },
+          {
+            "chunk_id": "c4c819fb88ae4ce897053f77930c3d84_p37_c0",
+            "page_start": 37,
+            "score": 0.015009
+          }
+        ]
+      },
+      {
+        "id": "Q04",
+        "question": "What was total electricity consumption from renewable sources in FY 2024-25?",
+        "evidence_found": true,
+        "relevant_rank": 1,
+        "retrieved": [
+          {
+            "chunk_id": "c4c819fb88ae4ce897053f77930c3d84_p35_c0",
+            "page_start": 35,
+            "score": 0.016393
+          },
+          {
+            "chunk_id": "c4c819fb88ae4ce897053f77930c3d84_p22_c1",
+            "page_start": 22,
+            "score": 0.015399
+          },
+          {
+            "chunk_id": "c4c819fb88ae4ce897053f77930c3d84_p21_c0",
+            "page_start": 21,
+            "score": 0.015268
+          },
+          {
+            "chunk_id": "c4c819fb88ae4ce897053f77930c3d84_p37_c0",
+            "page_start": 37,
+            "score": 0.015207
+          },
+          {
+            "chunk_id": "c4c819fb88ae4ce897053f77930c3d84_p4_c1",
+            "page_start": 4,
+            "score": 0.015155
+          }
+        ]
+      },
+      {
+        "id": "Q05",
+        "question": "What was the energy intensity per rupee of turnover in FY 2024-25?",
+        "evidence_found": true,
+        "relevant_rank": 1,
+        "retrieved": [
+          {
+            "chunk_id": "c4c819fb88ae4ce897053f77930c3d84_p35_c0",
+            "page_start": 35,
+            "score": 0.016393
+          },
+          {
+            "chunk_id": "c4c819fb88ae4ce897053f77930c3d84_p50_c0",
+            "page_start": 50,
+            "score": 0.015877
+          },
+          {
+            "chunk_id": "c4c819fb88ae4ce897053f77930c3d84_p49_c1",
+            "page_start": 49,
+            "score": 0.015877
+          },
+          {
+            "chunk_id": "c4c819fb88ae4ce897053f77930c3d84_p37_c0",
+            "page_start": 37,
+            "score": 0.015873
+          },
+          {
+            "chunk_id": "c4c819fb88ae4ce897053f77930c3d84_p36_c1",
+            "page_start": 36,
+            "score": 0.015045
+          }
+        ]
+      },
+      {
+        "id": "Q06",
+        "question": "What was the total energy consumed in FY 2023-24?",
+        "evidence_found": true,
+        "relevant_rank": 1,
+        "retrieved": [
+          {
+            "chunk_id": "c4c819fb88ae4ce897053f77930c3d84_p35_c0",
+            "page_start": 35,
+            "score": 0.016393
+          },
+          {
+            "chunk_id": "c4c819fb88ae4ce897053f77930c3d84_p22_c1",
+            "page_start": 22,
+            "score": 0.015275
+          },
+          {
+            "chunk_id": "c4c819fb88ae4ce897053f77930c3d84_p49_c1",
+            "page_start": 49,
+            "score": 0.015207
+          },
+          {
+            "chunk_id": "c4c819fb88ae4ce897053f77930c3d84_p37_c0",
+            "page_start": 37,
+            "score": 0.015107
+          },
+          {
+            "chunk_id": "c4c819fb88ae4ce897053f77930c3d84_p4_c1",
+            "page_start": 4,
+            "score": 0.015045
+          }
+        ]
+      },
+      {
+        "id": "Q07",
+        "question": "What was the total volume of water withdrawal in FY 2024-25?",
+        "evidence_found": true,
+        "relevant_rank": 4,
+        "retrieved": [
+          {
+            "chunk_id": "c4c819fb88ae4ce897053f77930c3d84_p36_c0",
+            "page_start": 36,
+            "score": 0.015772
+          },
+          {
+            "chunk_id": "c4c819fb88ae4ce897053f77930c3d84_p12_c1",
+            "page_start": 12,
+            "score": 0.015749
+          },
+          {
+            "chunk_id": "c4c819fb88ae4ce897053f77930c3d84_p4_c1",
+            "page_start": 4,
+            "score": 0.015385
+          },
+          {
+            "chunk_id": "c4c819fb88ae4ce897053f77930c3d84_p35_c0",
+            "page_start": 35,
+            "score": 0.015311
+          },
+          {
+            "chunk_id": "c4c819fb88ae4ce897053f77930c3d84_p38_c1",
+            "page_start": 38,
+            "score": 0.015107
+          }
+        ]
+      },
+      {
+        "id": "Q08",
+        "question": "What was the total volume of water consumption in FY 2024-25?",
+        "evidence_found": true,
+        "relevant_rank": 1,
+        "retrieved": [
+          {
+            "chunk_id": "c4c819fb88ae4ce897053f77930c3d84_p35_c0",
+            "page_start": 35,
+            "score": 0.016261
+          },
+          {
+            "chunk_id": "c4c819fb88ae4ce897053f77930c3d84_p36_c0",
+            "page_start": 36,
+            "score": 0.016009
+          },
+          {
+            "chunk_id": "c4c819fb88ae4ce897053f77930c3d84_p4_c1",
+            "page_start": 4,
+            "score": 0.015268
+          },
+          {
+            "chunk_id": "c4c819fb88ae4ce897053f77930c3d84_p38_c1",
+            "page_start": 38,
+            "score": 0.014881
+          },
+          {
+            "chunk_id": "c4c819fb88ae4ce897053f77930c3d84_p21_c0",
+            "page_start": 21,
+            "score": 0.014709
+          }
+        ]
+      },
+      {
+        "id": "Q09",
+        "question": "How much surface water was withdrawn in FY 2024-25?",
+        "evidence_found": true,
+        "relevant_rank": 2,
+        "retrieved": [
+          {
+            "chunk_id": "c4c819fb88ae4ce897053f77930c3d84_p36_c0",
+            "page_start": 36,
+            "score": 0.016261
+          },
+          {
+            "chunk_id": "c4c819fb88ae4ce897053f77930c3d84_p35_c0",
+            "page_start": 35,
+            "score": 0.015399
+          },
+          {
+            "chunk_id": "c4c819fb88ae4ce897053f77930c3d84_p12_c1",
+            "page_start": 12,
+            "score": 0.015399
+          },
+          {
+            "chunk_id": "c4c819fb88ae4ce897053f77930c3d84_p38_c0",
+            "page_start": 38,
+            "score": 0.014953
+          },
+          {
+            "chunk_id": "c4c819fb88ae4ce897053f77930c3d84_p38_c1",
+            "page_start": 38,
+            "score": 0.014914
+          }
+        ]
+      },
+      {
+        "id": "Q10",
+        "question": "What was the water intensity per rupee of turnover in FY 2024-25?",
+        "evidence_found": true,
+        "relevant_rank": 1,
+        "retrieved": [
+          {
+            "chunk_id": "c4c819fb88ae4ce897053f77930c3d84_p35_c0",
+            "page_start": 35,
+            "score": 0.016261
+          },
+          {
+            "chunk_id": "c4c819fb88ae4ce897053f77930c3d84_p50_c0",
+            "page_start": 50,
+            "score": 0.015505
+          },
+          {
+            "chunk_id": "c4c819fb88ae4ce897053f77930c3d84_p36_c0",
+            "page_start": 36,
+            "score": 0.01534
+          },
+          {
+            "chunk_id": "c4c819fb88ae4ce897053f77930c3d84_p49_c1",
+            "page_start": 49,
+            "score": 0.015207
+          },
+          {
+            "chunk_id": "c4c819fb88ae4ce897053f77930c3d84_p35_c1",
+            "page_start": 35,
+            "score": 0.015155
+          }
+        ]
+      },
+      {
+        "id": "Q11",
+        "question": "What were total Scope 1 emissions in FY 2024-25?",
+        "evidence_found": true,
+        "relevant_rank": 1,
+        "retrieved": [
+          {
+            "chunk_id": "c4c819fb88ae4ce897053f77930c3d84_p36_c1",
+            "page_start": 36,
+            "score": 0.016393
+          },
+          {
+            "chunk_id": "c4c819fb88ae4ce897053f77930c3d84_p50_c0",
+            "page_start": 50,
+            "score": 0.016129
+          },
+          {
+            "chunk_id": "c4c819fb88ae4ce897053f77930c3d84_p37_c0",
+            "page_start": 37,
+            "score": 0.015873
+          },
+          {
+            "chunk_id": "c4c819fb88ae4ce897053f77930c3d84_p38_c1",
+            "page_start": 38,
+            "score": 0.015625
+          },
+          {
+            "chunk_id": "c4c819fb88ae4ce897053f77930c3d84_p4_c1",
+            "page_start": 4,
+            "score": 0.015038
+          }
+        ]
+      },
+      {
+        "id": "Q12",
+        "question": "What were total Scope 2 emissions in FY 2024-25?",
+        "evidence_found": true,
+        "relevant_rank": 1,
+        "retrieved": [
+          {
+            "chunk_id": "c4c819fb88ae4ce897053f77930c3d84_p36_c1",
+            "page_start": 36,
+            "score": 0.016393
+          },
+          {
+            "chunk_id": "c4c819fb88ae4ce897053f77930c3d84_p50_c0",
+            "page_start": 50,
+            "score": 0.016001
+          },
+          {
+            "chunk_id": "c4c819fb88ae4ce897053f77930c3d84_p37_c0",
+            "page_start": 37,
+            "score": 0.015877
+          },
+          {
+            "chunk_id": "c4c819fb88ae4ce897053f77930c3d84_p4_c1",
+            "page_start": 4,
+            "score": 0.015399
+          },
+          {
+            "chunk_id": "c4c819fb88ae4ce897053f77930c3d84_p38_c1",
+            "page_start": 38,
+            "score": 0.015388
+          }
+        ]
+      },
+      {
+        "id": "Q13",
+        "question": "What were the VOC emissions in FY 2024-25?",
+        "evidence_found": true,
+        "relevant_rank": 5,
+        "retrieved": [
+          {
+            "chunk_id": "c4c819fb88ae4ce897053f77930c3d84_p36_c1",
+            "page_start": 36,
+            "score": 0.016133
+          },
+          {
+            "chunk_id": "c4c819fb88ae4ce897053f77930c3d84_p22_c0",
+            "page_start": 22,
+            "score": 0.015155
+          },
+          {
+            "chunk_id": "c4c819fb88ae4ce897053f77930c3d84_p22_c1",
+            "page_start": 22,
+            "score": 0.015107
+          },
+          {
+            "chunk_id": "c4c819fb88ae4ce897053f77930c3d84_p38_c1",
+            "page_start": 38,
+            "score": 0.015079
+          },
+          {
+            "chunk_id": "c4c819fb88ae4ce897053f77930c3d84_p36_c0",
+            "page_start": 36,
+            "score": 0.015046
+          }
+        ]
+      },
+      {
+        "id": "Q14",
+        "question": "What was the total waste generated in FY 2024-25?",
+        "evidence_found": true,
+        "relevant_rank": 1,
+        "retrieved": [
+          {
+            "chunk_id": "c4c819fb88ae4ce897053f77930c3d84_p37_c1",
+            "page_start": 37,
+            "score": 0.016393
+          },
+          {
+            "chunk_id": "c4c819fb88ae4ce897053f77930c3d84_p37_c0",
+            "page_start": 37,
+            "score": 0.016129
+          },
+          {
+            "chunk_id": "c4c819fb88ae4ce897053f77930c3d84_p50_c0",
+            "page_start": 50,
+            "score": 0.015625
+          },
+          {
+            "chunk_id": "c4c819fb88ae4ce897053f77930c3d84_p21_c0",
+            "page_start": 21,
+            "score": 0.015399
+          },
+          {
+            "chunk_id": "c4c819fb88ae4ce897053f77930c3d84_p22_c0",
+            "page_start": 22,
+            "score": 0.014979
+          }
+        ]
+      },
+      {
+        "id": "Q15",
+        "question": "How much waste was recovered in FY 2024-25?",
+        "evidence_found": true,
+        "relevant_rank": 1,
+        "retrieved": [
+          {
+            "chunk_id": "c4c819fb88ae4ce897053f77930c3d84_p37_c1",
+            "page_start": 37,
+            "score": 0.016261
+          },
+          {
+            "chunk_id": "c4c819fb88ae4ce897053f77930c3d84_p37_c0",
+            "page_start": 37,
+            "score": 0.016261
+          },
+          {
+            "chunk_id": "c4c819fb88ae4ce897053f77930c3d84_p50_c0",
+            "page_start": 50,
+            "score": 0.015629
+          },
+          {
+            "chunk_id": "c4c819fb88ae4ce897053f77930c3d84_p13_c0",
+            "page_start": 13,
+            "score": 0.014979
+          },
+          {
+            "chunk_id": "c4c819fb88ae4ce897053f77930c3d84_p21_c0",
+            "page_start": 21,
+            "score": 0.014955
+          }
+        ]
+      },
+      {
+        "id": "Q16",
+        "question": "How much waste was disposed in FY 2024-25?",
+        "evidence_found": true,
+        "relevant_rank": 1,
+        "retrieved": [
+          {
+            "chunk_id": "c4c819fb88ae4ce897053f77930c3d84_p37_c1",
+            "page_start": 37,
+            "score": 0.016393
+          },
+          {
+            "chunk_id": "c4c819fb88ae4ce897053f77930c3d84_p37_c0",
+            "page_start": 37,
+            "score": 0.016129
+          },
+          {
+            "chunk_id": "c4c819fb88ae4ce897053f77930c3d84_p50_c0",
+            "page_start": 50,
+            "score": 0.015749
+          },
+          {
+            "chunk_id": "c4c819fb88ae4ce897053f77930c3d84_p13_c0",
+            "page_start": 13,
+            "score": 0.014855
+          },
+          {
+            "chunk_id": "c4c819fb88ae4ce897053f77930c3d84_p21_c0",
+            "page_start": 21,
+            "score": 0.014835
+          }
+        ]
+      },
+      {
+        "id": "Q17",
+        "question": "How many total employees were reported at the end of FY 2024-25?",
+        "evidence_found": true,
+        "relevant_rank": 2,
+        "retrieved": [
+          {
+            "chunk_id": "c4c819fb88ae4ce897053f77930c3d84_p33_c0",
+            "page_start": 33,
+            "score": 0.01555
+          },
+          {
+            "chunk_id": "c4c819fb88ae4ce897053f77930c3d84_p25_c0",
+            "page_start": 25,
+            "score": 0.014953
+          },
+          {
+            "chunk_id": "c4c819fb88ae4ce897053f77930c3d84_p26_c1",
+            "page_start": 26,
+            "score": 0.014333
+          },
+          {
+            "chunk_id": "c4c819fb88ae4ce897053f77930c3d84_p24_c0",
+            "page_start": 24,
+            "score": 0.014271
+          },
+          {
+            "chunk_id": "c4c819fb88ae4ce897053f77930c3d84_p49_c1",
+            "page_start": 49,
+            "score": 0.014063
+          }
+        ]
+      },
+      {
+        "id": "Q18",
+        "question": "What percentage of the Board of Directors were female?",
+        "evidence_found": false,
+        "relevant_rank": null,
+        "retrieved": [
+          {
+            "chunk_id": "c4c819fb88ae4ce897053f77930c3d84_p16_c2",
+            "page_start": 16,
+            "score": 0.016129
+          },
+          {
+            "chunk_id": "c4c819fb88ae4ce897053f77930c3d84_p32_c1",
+            "page_start": 32,
+            "score": 0.016009
+          },
+          {
+            "chunk_id": "c4c819fb88ae4ce897053f77930c3d84_p44_c0",
+            "page_start": 44,
+            "score": 0.014297
+          },
+          {
+            "chunk_id": "c4c819fb88ae4ce897053f77930c3d84_p19_c1",
+            "page_start": 19,
+            "score": 0.014079
+          },
+          {
+            "chunk_id": "c4c819fb88ae4ce897053f77930c3d84_p4_c1",
+            "page_start": 4,
+            "score": 0.013826
+          }
+        ]
+      }
+    ],
+    "hybrid_rrf_structured": [
+      {
+        "id": "Q01",
+        "question": "What was the total energy consumed in FY 2024-25?",
+        "evidence_found": true,
+        "relevant_rank": 1,
+        "retrieved": [
+          {
+            "chunk_id": "c4c819fb88ae4ce897053f77930c3d84_p35_c0",
+            "page_start": 35,
+            "score": 0.016393
+          },
+          {
+            "chunk_id": "c4c819fb88ae4ce897053f77930c3d84_p22_c1",
+            "page_start": 22,
+            "score": 0.015399
+          },
+          {
+            "chunk_id": "c4c819fb88ae4ce897053f77930c3d84_p49_c1",
+            "page_start": 49,
+            "score": 0.015207
+          },
+          {
+            "chunk_id": "c4c819fb88ae4ce897053f77930c3d84_p37_c0",
+            "page_start": 37,
+            "score": 0.015107
+          },
+          {
+            "chunk_id": "c4c819fb88ae4ce897053f77930c3d84_p21_c0",
+            "page_start": 21,
+            "score": 0.015059
+          }
+        ]
+      },
+      {
+        "id": "Q02",
+        "question": "What was the total energy consumed from renewable sources in FY 2024-25?",
+        "evidence_found": true,
+        "relevant_rank": 1,
+        "retrieved": [
+          {
+            "chunk_id": "c4c819fb88ae4ce897053f77930c3d84_p35_c0",
+            "page_start": 35,
+            "score": 0.016393
+          },
+          {
+            "chunk_id": "c4c819fb88ae4ce897053f77930c3d84_p22_c1",
+            "page_start": 22,
+            "score": 0.015749
+          },
+          {
+            "chunk_id": "c4c819fb88ae4ce897053f77930c3d84_p37_c0",
+            "page_start": 37,
+            "score": 0.015527
+          },
+          {
+            "chunk_id": "c4c819fb88ae4ce897053f77930c3d84_p12_c0",
+            "page_start": 12,
+            "score": 0.015079
+          },
+          {
+            "chunk_id": "c4c819fb88ae4ce897053f77930c3d84_p16_c1",
+            "page_start": 16,
+            "score": 0.015045
+          }
+        ]
+      },
+      {
+        "id": "Q03",
+        "question": "What was the total energy consumed from non-renewable sources in FY 2024-25?",
+        "evidence_found": true,
+        "relevant_rank": 1,
+        "retrieved": [
+          {
+            "chunk_id": "c4c819fb88ae4ce897053f77930c3d84_p35_c0",
+            "page_start": 35,
+            "score": 0.016393
+          },
+          {
+            "chunk_id": "c4c819fb88ae4ce897053f77930c3d84_p22_c1",
+            "page_start": 22,
+            "score": 0.015289
+          },
+          {
+            "chunk_id": "c4c819fb88ae4ce897053f77930c3d84_p4_c1",
+            "page_start": 4,
+            "score": 0.015152
+          },
+          {
+            "chunk_id": "c4c819fb88ae4ce897053f77930c3d84_p12_c0",
+            "page_start": 12,
+            "score": 0.015079
+          },
+          {
+            "chunk_id": "c4c819fb88ae4ce897053f77930c3d84_p37_c0",
+            "page_start": 37,
+            "score": 0.015009
+          }
+        ]
+      },
+      {
+        "id": "Q04",
+        "question": "What was total electricity consumption from renewable sources in FY 2024-25?",
+        "evidence_found": true,
+        "relevant_rank": 1,
+        "retrieved": [
+          {
+            "chunk_id": "c4c819fb88ae4ce897053f77930c3d84_p35_c0",
+            "page_start": 35,
+            "score": 0.016393
+          },
+          {
+            "chunk_id": "c4c819fb88ae4ce897053f77930c3d84_p22_c1",
+            "page_start": 22,
+            "score": 0.015399
+          },
+          {
+            "chunk_id": "c4c819fb88ae4ce897053f77930c3d84_p21_c0",
+            "page_start": 21,
+            "score": 0.015268
+          },
+          {
+            "chunk_id": "c4c819fb88ae4ce897053f77930c3d84_p37_c0",
+            "page_start": 37,
+            "score": 0.015207
+          },
+          {
+            "chunk_id": "c4c819fb88ae4ce897053f77930c3d84_p4_c1",
+            "page_start": 4,
+            "score": 0.015155
+          }
+        ]
+      },
+      {
+        "id": "Q05",
+        "question": "What was the energy intensity per rupee of turnover in FY 2024-25?",
+        "evidence_found": true,
+        "relevant_rank": 1,
+        "retrieved": [
+          {
+            "chunk_id": "c4c819fb88ae4ce897053f77930c3d84_p35_c0",
+            "page_start": 35,
+            "score": 0.016393
+          },
+          {
+            "chunk_id": "c4c819fb88ae4ce897053f77930c3d84_p50_c0",
+            "page_start": 50,
+            "score": 0.015877
+          },
+          {
+            "chunk_id": "c4c819fb88ae4ce897053f77930c3d84_p49_c1",
+            "page_start": 49,
+            "score": 0.015877
+          },
+          {
+            "chunk_id": "c4c819fb88ae4ce897053f77930c3d84_p37_c0",
+            "page_start": 37,
+            "score": 0.015873
+          },
+          {
+            "chunk_id": "c4c819fb88ae4ce897053f77930c3d84_p36_c1",
+            "page_start": 36,
+            "score": 0.015045
+          }
+        ]
+      },
+      {
+        "id": "Q06",
+        "question": "What was the total energy consumed in FY 2023-24?",
+        "evidence_found": true,
+        "relevant_rank": 1,
+        "retrieved": [
+          {
+            "chunk_id": "c4c819fb88ae4ce897053f77930c3d84_p35_c0",
+            "page_start": 35,
+            "score": 0.016393
+          },
+          {
+            "chunk_id": "c4c819fb88ae4ce897053f77930c3d84_p22_c1",
+            "page_start": 22,
+            "score": 0.015275
+          },
+          {
+            "chunk_id": "c4c819fb88ae4ce897053f77930c3d84_p49_c1",
+            "page_start": 49,
+            "score": 0.015207
+          },
+          {
+            "chunk_id": "c4c819fb88ae4ce897053f77930c3d84_p37_c0",
+            "page_start": 37,
+            "score": 0.015107
+          },
+          {
+            "chunk_id": "c4c819fb88ae4ce897053f77930c3d84_p4_c1",
+            "page_start": 4,
+            "score": 0.015045
+          }
+        ]
+      },
+      {
+        "id": "Q07",
+        "question": "What was the total volume of water withdrawal in FY 2024-25?",
+        "evidence_found": true,
+        "relevant_rank": 4,
+        "retrieved": [
+          {
+            "chunk_id": "c4c819fb88ae4ce897053f77930c3d84_p36_c0",
+            "page_start": 36,
+            "score": 0.015772
+          },
+          {
+            "chunk_id": "c4c819fb88ae4ce897053f77930c3d84_p12_c1",
+            "page_start": 12,
+            "score": 0.015749
+          },
+          {
+            "chunk_id": "c4c819fb88ae4ce897053f77930c3d84_p4_c1",
+            "page_start": 4,
+            "score": 0.015385
+          },
+          {
+            "chunk_id": "c4c819fb88ae4ce897053f77930c3d84_p35_c0",
+            "page_start": 35,
+            "score": 0.015311
+          },
+          {
+            "chunk_id": "c4c819fb88ae4ce897053f77930c3d84_p38_c1",
+            "page_start": 38,
+            "score": 0.015107
+          }
+        ]
+      },
+      {
+        "id": "Q08",
+        "question": "What was the total volume of water consumption in FY 2024-25?",
+        "evidence_found": true,
+        "relevant_rank": 1,
+        "retrieved": [
+          {
+            "chunk_id": "c4c819fb88ae4ce897053f77930c3d84_p35_c0",
+            "page_start": 35,
+            "score": 0.016261
+          },
+          {
+            "chunk_id": "c4c819fb88ae4ce897053f77930c3d84_p36_c0",
+            "page_start": 36,
+            "score": 0.016009
+          },
+          {
+            "chunk_id": "c4c819fb88ae4ce897053f77930c3d84_p4_c1",
+            "page_start": 4,
+            "score": 0.015268
+          },
+          {
+            "chunk_id": "c4c819fb88ae4ce897053f77930c3d84_p38_c1",
+            "page_start": 38,
+            "score": 0.014881
+          },
+          {
+            "chunk_id": "c4c819fb88ae4ce897053f77930c3d84_p21_c0",
+            "page_start": 21,
+            "score": 0.014709
+          }
+        ]
+      },
+      {
+        "id": "Q09",
+        "question": "How much surface water was withdrawn in FY 2024-25?",
+        "evidence_found": true,
+        "relevant_rank": 2,
+        "retrieved": [
+          {
+            "chunk_id": "c4c819fb88ae4ce897053f77930c3d84_p36_c0",
+            "page_start": 36,
+            "score": 0.016261
+          },
+          {
+            "chunk_id": "c4c819fb88ae4ce897053f77930c3d84_p35_c0",
+            "page_start": 35,
+            "score": 0.015399
+          },
+          {
+            "chunk_id": "c4c819fb88ae4ce897053f77930c3d84_p12_c1",
+            "page_start": 12,
+            "score": 0.015399
+          },
+          {
+            "chunk_id": "c4c819fb88ae4ce897053f77930c3d84_p38_c0",
+            "page_start": 38,
+            "score": 0.014953
+          },
+          {
+            "chunk_id": "c4c819fb88ae4ce897053f77930c3d84_p38_c1",
+            "page_start": 38,
+            "score": 0.014914
+          }
+        ]
+      },
+      {
+        "id": "Q10",
+        "question": "What was the water intensity per rupee of turnover in FY 2024-25?",
+        "evidence_found": true,
+        "relevant_rank": 1,
+        "retrieved": [
+          {
+            "chunk_id": "c4c819fb88ae4ce897053f77930c3d84_p35_c0",
+            "page_start": 35,
+            "score": 0.016261
+          },
+          {
+            "chunk_id": "c4c819fb88ae4ce897053f77930c3d84_p50_c0",
+            "page_start": 50,
+            "score": 0.015505
+          },
+          {
+            "chunk_id": "c4c819fb88ae4ce897053f77930c3d84_p36_c0",
+            "page_start": 36,
+            "score": 0.01534
+          },
+          {
+            "chunk_id": "c4c819fb88ae4ce897053f77930c3d84_p49_c1",
+            "page_start": 49,
+            "score": 0.015207
+          },
+          {
+            "chunk_id": "c4c819fb88ae4ce897053f77930c3d84_p35_c1",
+            "page_start": 35,
+            "score": 0.015155
+          }
+        ]
+      },
+      {
+        "id": "Q11",
+        "question": "What were total Scope 1 emissions in FY 2024-25?",
+        "evidence_found": true,
+        "relevant_rank": 1,
+        "retrieved": [
+          {
+            "chunk_id": "c4c819fb88ae4ce897053f77930c3d84_p36_c1",
+            "page_start": 36,
+            "score": 0.016393
+          },
+          {
+            "chunk_id": "c4c819fb88ae4ce897053f77930c3d84_p50_c0",
+            "page_start": 50,
+            "score": 0.016129
+          },
+          {
+            "chunk_id": "c4c819fb88ae4ce897053f77930c3d84_p37_c0",
+            "page_start": 37,
+            "score": 0.015873
+          },
+          {
+            "chunk_id": "c4c819fb88ae4ce897053f77930c3d84_p38_c1",
+            "page_start": 38,
+            "score": 0.015625
+          },
+          {
+            "chunk_id": "c4c819fb88ae4ce897053f77930c3d84_p4_c1",
+            "page_start": 4,
+            "score": 0.015038
+          }
+        ]
+      },
+      {
+        "id": "Q12",
+        "question": "What were total Scope 2 emissions in FY 2024-25?",
+        "evidence_found": true,
+        "relevant_rank": 1,
+        "retrieved": [
+          {
+            "chunk_id": "c4c819fb88ae4ce897053f77930c3d84_p36_c1",
+            "page_start": 36,
+            "score": 0.016393
+          },
+          {
+            "chunk_id": "c4c819fb88ae4ce897053f77930c3d84_p50_c0",
+            "page_start": 50,
+            "score": 0.016001
+          },
+          {
+            "chunk_id": "c4c819fb88ae4ce897053f77930c3d84_p37_c0",
+            "page_start": 37,
+            "score": 0.015877
+          },
+          {
+            "chunk_id": "c4c819fb88ae4ce897053f77930c3d84_p4_c1",
+            "page_start": 4,
+            "score": 0.015399
+          },
+          {
+            "chunk_id": "c4c819fb88ae4ce897053f77930c3d84_p38_c1",
+            "page_start": 38,
+            "score": 0.015388
+          }
+        ]
+      },
+      {
+        "id": "Q13",
+        "question": "What were the VOC emissions in FY 2024-25?",
+        "evidence_found": true,
+        "relevant_rank": 5,
+        "retrieved": [
+          {
+            "chunk_id": "c4c819fb88ae4ce897053f77930c3d84_p36_c1",
+            "page_start": 36,
+            "score": 0.016133
+          },
+          {
+            "chunk_id": "c4c819fb88ae4ce897053f77930c3d84_p22_c0",
+            "page_start": 22,
+            "score": 0.015155
+          },
+          {
+            "chunk_id": "c4c819fb88ae4ce897053f77930c3d84_p22_c1",
+            "page_start": 22,
+            "score": 0.015107
+          },
+          {
+            "chunk_id": "c4c819fb88ae4ce897053f77930c3d84_p38_c1",
+            "page_start": 38,
+            "score": 0.015079
+          },
+          {
+            "chunk_id": "c4c819fb88ae4ce897053f77930c3d84_p36_c0",
+            "page_start": 36,
+            "score": 0.015046
+          }
+        ]
+      },
+      {
+        "id": "Q14",
+        "question": "What was the total waste generated in FY 2024-25?",
+        "evidence_found": true,
+        "relevant_rank": 1,
+        "retrieved": [
+          {
+            "chunk_id": "c4c819fb88ae4ce897053f77930c3d84_p37_c1",
+            "page_start": 37,
+            "score": 0.016393
+          },
+          {
+            "chunk_id": "c4c819fb88ae4ce897053f77930c3d84_p37_c0",
+            "page_start": 37,
+            "score": 0.016129
+          },
+          {
+            "chunk_id": "c4c819fb88ae4ce897053f77930c3d84_p50_c0",
+            "page_start": 50,
+            "score": 0.015625
+          },
+          {
+            "chunk_id": "c4c819fb88ae4ce897053f77930c3d84_p21_c0",
+            "page_start": 21,
+            "score": 0.015399
+          },
+          {
+            "chunk_id": "c4c819fb88ae4ce897053f77930c3d84_p22_c0",
+            "page_start": 22,
+            "score": 0.014979
+          }
+        ]
+      },
+      {
+        "id": "Q15",
+        "question": "How much waste was recovered in FY 2024-25?",
+        "evidence_found": true,
+        "relevant_rank": 1,
+        "retrieved": [
+          {
+            "chunk_id": "c4c819fb88ae4ce897053f77930c3d84_p37_c1",
+            "page_start": 37,
+            "score": 0.016261
+          },
+          {
+            "chunk_id": "c4c819fb88ae4ce897053f77930c3d84_p37_c0",
+            "page_start": 37,
+            "score": 0.016261
+          },
+          {
+            "chunk_id": "c4c819fb88ae4ce897053f77930c3d84_p50_c0",
+            "page_start": 50,
+            "score": 0.015629
+          },
+          {
+            "chunk_id": "c4c819fb88ae4ce897053f77930c3d84_p13_c0",
+            "page_start": 13,
+            "score": 0.014979
+          },
+          {
+            "chunk_id": "c4c819fb88ae4ce897053f77930c3d84_p21_c0",
+            "page_start": 21,
+            "score": 0.014955
+          }
+        ]
+      },
+      {
+        "id": "Q16",
+        "question": "How much waste was disposed in FY 2024-25?",
+        "evidence_found": true,
+        "relevant_rank": 1,
+        "retrieved": [
+          {
+            "chunk_id": "c4c819fb88ae4ce897053f77930c3d84_p37_c1",
+            "page_start": 37,
+            "score": 0.016393
+          },
+          {
+            "chunk_id": "c4c819fb88ae4ce897053f77930c3d84_p37_c0",
+            "page_start": 37,
+            "score": 0.016129
+          },
+          {
+            "chunk_id": "c4c819fb88ae4ce897053f77930c3d84_p50_c0",
+            "page_start": 50,
+            "score": 0.015749
+          },
+          {
+            "chunk_id": "c4c819fb88ae4ce897053f77930c3d84_p13_c0",
+            "page_start": 13,
+            "score": 0.014855
+          },
+          {
+            "chunk_id": "c4c819fb88ae4ce897053f77930c3d84_p21_c0",
+            "page_start": 21,
+            "score": 0.014835
+          }
+        ]
+      },
+      {
+        "id": "Q17",
+        "question": "How many total employees were reported at the end of FY 2024-25?",
+        "evidence_found": true,
+        "relevant_rank": 2,
+        "retrieved": [
+          {
+            "chunk_id": "c4c819fb88ae4ce897053f77930c3d84_p33_c0",
+            "page_start": 33,
+            "score": 0.01555
+          },
+          {
+            "chunk_id": "c4c819fb88ae4ce897053f77930c3d84_p25_c0",
+            "page_start": 25,
+            "score": 0.014953
+          },
+          {
+            "chunk_id": "c4c819fb88ae4ce897053f77930c3d84_p26_c1",
+            "page_start": 26,
+            "score": 0.014333
+          },
+          {
+            "chunk_id": "c4c819fb88ae4ce897053f77930c3d84_p24_c0",
+            "page_start": 24,
+            "score": 0.014271
+          },
+          {
+            "chunk_id": "c4c819fb88ae4ce897053f77930c3d84_p49_c1",
+            "page_start": 49,
+            "score": 0.014063
+          }
+        ]
+      },
+      {
+        "id": "Q18",
+        "question": "What percentage of the Board of Directors were female?",
+        "evidence_found": true,
+        "relevant_rank": 2,
+        "retrieved": [
+          {
+            "chunk_id": "c4c819fb88ae4ce897053f77930c3d84_p32_c1",
+            "page_start": 32,
+            "score": 0.022009
+          },
+          {
+            "chunk_id": "c4c819fb88ae4ce897053f77930c3d84_p5_c0",
+            "page_start": 5,
+            "score": 0.019506
+          },
+          {
+            "chunk_id": "c4c819fb88ae4ce897053f77930c3d84_p16_c2",
+            "page_start": 16,
+            "score": 0.016129
+          },
+          {
+            "chunk_id": "c4c819fb88ae4ce897053f77930c3d84_p44_c0",
+            "page_start": 44,
+            "score": 0.014297
+          },
+          {
+            "chunk_id": "c4c819fb88ae4ce897053f77930c3d84_p19_c1",
+            "page_start": 19,
+            "score": 0.014079
+          }
+        ]
+      }
+    ]
+  }
+}

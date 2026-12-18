@@ -1,0 +1,997 @@
+{
+  "dataset": "RIL BRSR FY 2024-25",
+  "source": "https://www.ril.com/reports/BRSR202425.pdf",
+  "dataset_file": "golden_questions.json",
+  "structured_boost": true,
+  "summary": {
+    "questions": 20,
+    "answerable_questions": 18,
+    "unanswerable_questions": 2,
+    "recall_at_5": 1.0,
+    "mrr": 0.8306,
+    "answer_accuracy": 1.0,
+    "abstention_accuracy": 1.0
+  },
+  "results": [
+    {
+      "id": "Q01",
+      "category": "energy",
+      "question": "What was the total energy consumed in FY 2024-25?",
+      "expected_answer": "48,16,41,954",
+      "actual_answer": "48,16,41,954",
+      "answer_correct": true,
+      "evidence_found": true,
+      "relevant_rank": 1,
+      "retrieved": [
+        {
+          "chunk_id": "c4c819fb88ae4ce897053f77930c3d84_p35_c0",
+          "document_name": "BRSR202425.pdf",
+          "page_start": 35,
+          "page_end": 35,
+          "score": 0.0164
+        },
+        {
+          "chunk_id": "c4c819fb88ae4ce897053f77930c3d84_p22_c1",
+          "document_name": "BRSR202425.pdf",
+          "page_start": 22,
+          "page_end": 22,
+          "score": 0.0154
+        },
+        {
+          "chunk_id": "c4c819fb88ae4ce897053f77930c3d84_p49_c1",
+          "document_name": "BRSR202425.pdf",
+          "page_start": 49,
+          "page_end": 49,
+          "score": 0.0152
+        },
+        {
+          "chunk_id": "c4c819fb88ae4ce897053f77930c3d84_p37_c0",
+          "document_name": "BRSR202425.pdf",
+          "page_start": 37,
+          "page_end": 37,
+          "score": 0.0151
+        },
+        {
+          "chunk_id": "c4c819fb88ae4ce897053f77930c3d84_p21_c0",
+          "document_name": "BRSR202425.pdf",
+          "page_start": 21,
+          "page_end": 21,
+          "score": 0.0151
+        }
+      ],
+      "abstention_expected": false,
+      "abstention_correct": null
+    },
+    {
+      "id": "Q02",
+      "category": "energy",
+      "question": "What was the total energy consumed from renewable sources in FY 2024-25?",
+      "expected_answer": "53,44,930",
+      "actual_answer": "53,44,930",
+      "answer_correct": true,
+      "evidence_found": true,
+      "relevant_rank": 1,
+      "retrieved": [
+        {
+          "chunk_id": "c4c819fb88ae4ce897053f77930c3d84_p35_c0",
+          "document_name": "BRSR202425.pdf",
+          "page_start": 35,
+          "page_end": 35,
+          "score": 0.0164
+        },
+        {
+          "chunk_id": "c4c819fb88ae4ce897053f77930c3d84_p22_c1",
+          "document_name": "BRSR202425.pdf",
+          "page_start": 22,
+          "page_end": 22,
+          "score": 0.0157
+        },
+        {
+          "chunk_id": "c4c819fb88ae4ce897053f77930c3d84_p37_c0",
+          "document_name": "BRSR202425.pdf",
+          "page_start": 37,
+          "page_end": 37,
+          "score": 0.0155
+        },
+        {
+          "chunk_id": "c4c819fb88ae4ce897053f77930c3d84_p12_c0",
+          "document_name": "BRSR202425.pdf",
+          "page_start": 12,
+          "page_end": 12,
+          "score": 0.0151
+        },
+        {
+          "chunk_id": "c4c819fb88ae4ce897053f77930c3d84_p16_c1",
+          "document_name": "BRSR202425.pdf",
+          "page_start": 16,
+          "page_end": 16,
+          "score": 0.015
+        }
+      ],
+      "abstention_expected": false,
+      "abstention_correct": null
+    },
+    {
+      "id": "Q03",
+      "category": "energy",
+      "question": "What was the total energy consumed from non-renewable sources in FY 2024-25?",
+      "expected_answer": "47,62,97,024",
+      "actual_answer": "47,62,97,024",
+      "answer_correct": true,
+      "evidence_found": true,
+      "relevant_rank": 1,
+      "retrieved": [
+        {
+          "chunk_id": "c4c819fb88ae4ce897053f77930c3d84_p35_c0",
+          "document_name": "BRSR202425.pdf",
+          "page_start": 35,
+          "page_end": 35,
+          "score": 0.0164
+        },
+        {
+          "chunk_id": "c4c819fb88ae4ce897053f77930c3d84_p22_c1",
+          "document_name": "BRSR202425.pdf",
+          "page_start": 22,
+          "page_end": 22,
+          "score": 0.0153
+        },
+        {
+          "chunk_id": "c4c819fb88ae4ce897053f77930c3d84_p4_c1",
+          "document_name": "BRSR202425.pdf",
+          "page_start": 4,
+          "page_end": 4,
+          "score": 0.0152
+        },
+        {
+          "chunk_id": "c4c819fb88ae4ce897053f77930c3d84_p12_c0",
+          "document_name": "BRSR202425.pdf",
+          "page_start": 12,
+          "page_end": 12,
+          "score": 0.0151
+        },
+        {
+          "chunk_id": "c4c819fb88ae4ce897053f77930c3d84_p37_c0",
+          "document_name": "BRSR202425.pdf",
+          "page_start": 37,
+          "page_end": 37,
+          "score": 0.015
+        }
+      ],
+      "abstention_expected": false,
+      "abstention_correct": null
+    },
+    {
+      "id": "Q04",
+      "category": "energy",
+      "question": "What was total electricity consumption from renewable sources in FY 2024-25?",
+      "expected_answer": "46,312",
+      "actual_answer": "46,312",
+      "answer_correct": true,
+      "evidence_found": true,
+      "relevant_rank": 1,
+      "retrieved": [
+        {
+          "chunk_id": "c4c819fb88ae4ce897053f77930c3d84_p35_c0",
+          "document_name": "BRSR202425.pdf",
+          "page_start": 35,
+          "page_end": 35,
+          "score": 0.0164
+        },
+        {
+          "chunk_id": "c4c819fb88ae4ce897053f77930c3d84_p22_c1",
+          "document_name": "BRSR202425.pdf",
+          "page_start": 22,
+          "page_end": 22,
+          "score": 0.0154
+        },
+        {
+          "chunk_id": "c4c819fb88ae4ce897053f77930c3d84_p21_c0",
+          "document_name": "BRSR202425.pdf",
+          "page_start": 21,
+          "page_end": 21,
+          "score": 0.0153
+        },
+        {
+          "chunk_id": "c4c819fb88ae4ce897053f77930c3d84_p37_c0",
+          "document_name": "BRSR202425.pdf",
+          "page_start": 37,
+          "page_end": 37,
+          "score": 0.0152
+        },
+        {
+          "chunk_id": "c4c819fb88ae4ce897053f77930c3d84_p4_c1",
+          "document_name": "BRSR202425.pdf",
+          "page_start": 4,
+          "page_end": 4,
+          "score": 0.0152
+        }
+      ],
+      "abstention_expected": false,
+      "abstention_correct": null
+    },
+    {
+      "id": "Q05",
+      "category": "energy",
+      "question": "What was the energy intensity per rupee of turnover in FY 2024-25?",
+      "expected_answer": "0.0000864 GJ/INR",
+      "actual_answer": "0.0000864",
+      "answer_correct": true,
+      "evidence_found": true,
+      "relevant_rank": 1,
+      "retrieved": [
+        {
+          "chunk_id": "c4c819fb88ae4ce897053f77930c3d84_p35_c0",
+          "document_name": "BRSR202425.pdf",
+          "page_start": 35,
+          "page_end": 35,
+          "score": 0.0164
+        },
+        {
+          "chunk_id": "c4c819fb88ae4ce897053f77930c3d84_p50_c0",
+          "document_name": "BRSR202425.pdf",
+          "page_start": 50,
+          "page_end": 50,
+          "score": 0.0159
+        },
+        {
+          "chunk_id": "c4c819fb88ae4ce897053f77930c3d84_p49_c1",
+          "document_name": "BRSR202425.pdf",
+          "page_start": 49,
+          "page_end": 49,
+          "score": 0.0159
+        },
+        {
+          "chunk_id": "c4c819fb88ae4ce897053f77930c3d84_p37_c0",
+          "document_name": "BRSR202425.pdf",
+          "page_start": 37,
+          "page_end": 37,
+          "score": 0.0159
+        },
+        {
+          "chunk_id": "c4c819fb88ae4ce897053f77930c3d84_p36_c1",
+          "document_name": "BRSR202425.pdf",
+          "page_start": 36,
+          "page_end": 36,
+          "score": 0.015
+        }
+      ],
+      "abstention_expected": false,
+      "abstention_correct": null
+    },
+    {
+      "id": "Q06",
+      "category": "energy",
+      "question": "What was the total energy consumed in FY 2023-24?",
+      "expected_answer": "46,42,00,812",
+      "actual_answer": "46,42,00,812",
+      "answer_correct": true,
+      "evidence_found": true,
+      "relevant_rank": 1,
+      "retrieved": [
+        {
+          "chunk_id": "c4c819fb88ae4ce897053f77930c3d84_p35_c0",
+          "document_name": "BRSR202425.pdf",
+          "page_start": 35,
+          "page_end": 35,
+          "score": 0.0164
+        },
+        {
+          "chunk_id": "c4c819fb88ae4ce897053f77930c3d84_p22_c1",
+          "document_name": "BRSR202425.pdf",
+          "page_start": 22,
+          "page_end": 22,
+          "score": 0.0153
+        },
+        {
+          "chunk_id": "c4c819fb88ae4ce897053f77930c3d84_p49_c1",
+          "document_name": "BRSR202425.pdf",
+          "page_start": 49,
+          "page_end": 49,
+          "score": 0.0152
+        },
+        {
+          "chunk_id": "c4c819fb88ae4ce897053f77930c3d84_p37_c0",
+          "document_name": "BRSR202425.pdf",
+          "page_start": 37,
+          "page_end": 37,
+          "score": 0.0151
+        },
+        {
+          "chunk_id": "c4c819fb88ae4ce897053f77930c3d84_p4_c1",
+          "document_name": "BRSR202425.pdf",
+          "page_start": 4,
+          "page_end": 4,
+          "score": 0.015
+        }
+      ],
+      "abstention_expected": false,
+      "abstention_correct": null
+    },
+    {
+      "id": "Q07",
+      "category": "water",
+      "question": "What was the total volume of water withdrawal in FY 2024-25?",
+      "expected_answer": "20,84,65,383 kilolitres",
+      "actual_answer": "20,84,65,383",
+      "answer_correct": true,
+      "evidence_found": true,
+      "relevant_rank": 4,
+      "retrieved": [
+        {
+          "chunk_id": "c4c819fb88ae4ce897053f77930c3d84_p36_c0",
+          "document_name": "BRSR202425.pdf",
+          "page_start": 36,
+          "page_end": 36,
+          "score": 0.0158
+        },
+        {
+          "chunk_id": "c4c819fb88ae4ce897053f77930c3d84_p12_c1",
+          "document_name": "BRSR202425.pdf",
+          "page_start": 12,
+          "page_end": 12,
+          "score": 0.0157
+        },
+        {
+          "chunk_id": "c4c819fb88ae4ce897053f77930c3d84_p4_c1",
+          "document_name": "BRSR202425.pdf",
+          "page_start": 4,
+          "page_end": 4,
+          "score": 0.0154
+        },
+        {
+          "chunk_id": "c4c819fb88ae4ce897053f77930c3d84_p35_c0",
+          "document_name": "BRSR202425.pdf",
+          "page_start": 35,
+          "page_end": 35,
+          "score": 0.0153
+        },
+        {
+          "chunk_id": "c4c819fb88ae4ce897053f77930c3d84_p38_c1",
+          "document_name": "BRSR202425.pdf",
+          "page_start": 38,
+          "page_end": 38,
+          "score": 0.0151
+        }
+      ],
+      "abstention_expected": false,
+      "abstention_correct": null
+    },
+    {
+      "id": "Q08",
+      "category": "water",
+      "question": "What was the total volume of water consumption in FY 2024-25?",
+      "expected_answer": "20,84,65,383 kilolitres",
+      "actual_answer": "20,84,65,383",
+      "answer_correct": true,
+      "evidence_found": true,
+      "relevant_rank": 1,
+      "retrieved": [
+        {
+          "chunk_id": "c4c819fb88ae4ce897053f77930c3d84_p35_c0",
+          "document_name": "BRSR202425.pdf",
+          "page_start": 35,
+          "page_end": 35,
+          "score": 0.0163
+        },
+        {
+          "chunk_id": "c4c819fb88ae4ce897053f77930c3d84_p36_c0",
+          "document_name": "BRSR202425.pdf",
+          "page_start": 36,
+          "page_end": 36,
+          "score": 0.016
+        },
+        {
+          "chunk_id": "c4c819fb88ae4ce897053f77930c3d84_p4_c1",
+          "document_name": "BRSR202425.pdf",
+          "page_start": 4,
+          "page_end": 4,
+          "score": 0.0153
+        },
+        {
+          "chunk_id": "c4c819fb88ae4ce897053f77930c3d84_p38_c1",
+          "document_name": "BRSR202425.pdf",
+          "page_start": 38,
+          "page_end": 38,
+          "score": 0.0149
+        },
+        {
+          "chunk_id": "c4c819fb88ae4ce897053f77930c3d84_p21_c0",
+          "document_name": "BRSR202425.pdf",
+          "page_start": 21,
+          "page_end": 21,
+          "score": 0.0147
+        }
+      ],
+      "abstention_expected": false,
+      "abstention_correct": null
+    },
+    {
+      "id": "Q09",
+      "category": "water",
+      "question": "How much surface water was withdrawn in FY 2024-25?",
+      "expected_answer": "9,72,17,804 kilolitres",
+      "actual_answer": "9,72,17,804",
+      "answer_correct": true,
+      "evidence_found": true,
+      "relevant_rank": 2,
+      "retrieved": [
+        {
+          "chunk_id": "c4c819fb88ae4ce897053f77930c3d84_p36_c0",
+          "document_name": "BRSR202425.pdf",
+          "page_start": 36,
+          "page_end": 36,
+          "score": 0.0163
+        },
+        {
+          "chunk_id": "c4c819fb88ae4ce897053f77930c3d84_p35_c0",
+          "document_name": "BRSR202425.pdf",
+          "page_start": 35,
+          "page_end": 35,
+          "score": 0.0154
+        },
+        {
+          "chunk_id": "c4c819fb88ae4ce897053f77930c3d84_p12_c1",
+          "document_name": "BRSR202425.pdf",
+          "page_start": 12,
+          "page_end": 12,
+          "score": 0.0154
+        },
+        {
+          "chunk_id": "c4c819fb88ae4ce897053f77930c3d84_p38_c0",
+          "document_name": "BRSR202425.pdf",
+          "page_start": 38,
+          "page_end": 38,
+          "score": 0.015
+        },
+        {
+          "chunk_id": "c4c819fb88ae4ce897053f77930c3d84_p38_c1",
+          "document_name": "BRSR202425.pdf",
+          "page_start": 38,
+          "page_end": 38,
+          "score": 0.0149
+        }
+      ],
+      "abstention_expected": false,
+      "abstention_correct": null
+    },
+    {
+      "id": "Q10",
+      "category": "water",
+      "question": "What was the water intensity per rupee of turnover in FY 2024-25?",
+      "expected_answer": "0.0000374 KL/INR",
+      "actual_answer": "0.0000374",
+      "answer_correct": true,
+      "evidence_found": true,
+      "relevant_rank": 1,
+      "retrieved": [
+        {
+          "chunk_id": "c4c819fb88ae4ce897053f77930c3d84_p35_c0",
+          "document_name": "BRSR202425.pdf",
+          "page_start": 35,
+          "page_end": 35,
+          "score": 0.0163
+        },
+        {
+          "chunk_id": "c4c819fb88ae4ce897053f77930c3d84_p50_c0",
+          "document_name": "BRSR202425.pdf",
+          "page_start": 50,
+          "page_end": 50,
+          "score": 0.0155
+        },
+        {
+          "chunk_id": "c4c819fb88ae4ce897053f77930c3d84_p36_c0",
+          "document_name": "BRSR202425.pdf",
+          "page_start": 36,
+          "page_end": 36,
+          "score": 0.0153
+        },
+        {
+          "chunk_id": "c4c819fb88ae4ce897053f77930c3d84_p49_c1",
+          "document_name": "BRSR202425.pdf",
+          "page_start": 49,
+          "page_end": 49,
+          "score": 0.0152
+        },
+        {
+          "chunk_id": "c4c819fb88ae4ce897053f77930c3d84_p35_c1",
+          "document_name": "BRSR202425.pdf",
+          "page_start": 35,
+          "page_end": 35,
+          "score": 0.0152
+        }
+      ],
+      "abstention_expected": false,
+      "abstention_correct": null
+    },
+    {
+      "id": "Q11",
+      "category": "emissions",
+      "question": "What were total Scope 1 emissions in FY 2024-25?",
+      "expected_answer": "3,64,59,294 metric tonnes of CO2 equivalent",
+      "actual_answer": "3,64,59,294",
+      "answer_correct": true,
+      "evidence_found": true,
+      "relevant_rank": 1,
+      "retrieved": [
+        {
+          "chunk_id": "c4c819fb88ae4ce897053f77930c3d84_p36_c1",
+          "document_name": "BRSR202425.pdf",
+          "page_start": 36,
+          "page_end": 36,
+          "score": 0.0164
+        },
+        {
+          "chunk_id": "c4c819fb88ae4ce897053f77930c3d84_p50_c0",
+          "document_name": "BRSR202425.pdf",
+          "page_start": 50,
+          "page_end": 50,
+          "score": 0.0161
+        },
+        {
+          "chunk_id": "c4c819fb88ae4ce897053f77930c3d84_p37_c0",
+          "document_name": "BRSR202425.pdf",
+          "page_start": 37,
+          "page_end": 37,
+          "score": 0.0159
+        },
+        {
+          "chunk_id": "c4c819fb88ae4ce897053f77930c3d84_p38_c1",
+          "document_name": "BRSR202425.pdf",
+          "page_start": 38,
+          "page_end": 38,
+          "score": 0.0156
+        },
+        {
+          "chunk_id": "c4c819fb88ae4ce897053f77930c3d84_p4_c1",
+          "document_name": "BRSR202425.pdf",
+          "page_start": 4,
+          "page_end": 4,
+          "score": 0.015
+        }
+      ],
+      "abstention_expected": false,
+      "abstention_correct": null
+    },
+    {
+      "id": "Q12",
+      "category": "emissions",
+      "question": "What were total Scope 2 emissions in FY 2024-25?",
+      "expected_answer": "14,70,097 metric tonnes of CO2 equivalent",
+      "actual_answer": "14,70,097",
+      "answer_correct": true,
+      "evidence_found": true,
+      "relevant_rank": 1,
+      "retrieved": [
+        {
+          "chunk_id": "c4c819fb88ae4ce897053f77930c3d84_p36_c1",
+          "document_name": "BRSR202425.pdf",
+          "page_start": 36,
+          "page_end": 36,
+          "score": 0.0164
+        },
+        {
+          "chunk_id": "c4c819fb88ae4ce897053f77930c3d84_p50_c0",
+          "document_name": "BRSR202425.pdf",
+          "page_start": 50,
+          "page_end": 50,
+          "score": 0.016
+        },
+        {
+          "chunk_id": "c4c819fb88ae4ce897053f77930c3d84_p37_c0",
+          "document_name": "BRSR202425.pdf",
+          "page_start": 37,
+          "page_end": 37,
+          "score": 0.0159
+        },
+        {
+          "chunk_id": "c4c819fb88ae4ce897053f77930c3d84_p4_c1",
+          "document_name": "BRSR202425.pdf",
+          "page_start": 4,
+          "page_end": 4,
+          "score": 0.0154
+        },
+        {
+          "chunk_id": "c4c819fb88ae4ce897053f77930c3d84_p38_c1",
+          "document_name": "BRSR202425.pdf",
+          "page_start": 38,
+          "page_end": 38,
+          "score": 0.0154
+        }
+      ],
+      "abstention_expected": false,
+      "abstention_correct": null
+    },
+    {
+      "id": "Q13",
+      "category": "air emissions",
+      "question": "What were the VOC emissions in FY 2024-25?",
+      "expected_answer": "48,465 tonnes",
+      "actual_answer": "48,465",
+      "answer_correct": true,
+      "evidence_found": true,
+      "relevant_rank": 5,
+      "retrieved": [
+        {
+          "chunk_id": "c4c819fb88ae4ce897053f77930c3d84_p36_c1",
+          "document_name": "BRSR202425.pdf",
+          "page_start": 36,
+          "page_end": 36,
+          "score": 0.0161
+        },
+        {
+          "chunk_id": "c4c819fb88ae4ce897053f77930c3d84_p22_c0",
+          "document_name": "BRSR202425.pdf",
+          "page_start": 22,
+          "page_end": 22,
+          "score": 0.0152
+        },
+        {
+          "chunk_id": "c4c819fb88ae4ce897053f77930c3d84_p22_c1",
+          "document_name": "BRSR202425.pdf",
+          "page_start": 22,
+          "page_end": 22,
+          "score": 0.0151
+        },
+        {
+          "chunk_id": "c4c819fb88ae4ce897053f77930c3d84_p38_c1",
+          "document_name": "BRSR202425.pdf",
+          "page_start": 38,
+          "page_end": 38,
+          "score": 0.0151
+        },
+        {
+          "chunk_id": "c4c819fb88ae4ce897053f77930c3d84_p36_c0",
+          "document_name": "BRSR202425.pdf",
+          "page_start": 36,
+          "page_end": 36,
+          "score": 0.015
+        }
+      ],
+      "abstention_expected": false,
+      "abstention_correct": null
+    },
+    {
+      "id": "Q14",
+      "category": "waste",
+      "question": "What was the total waste generated in FY 2024-25?",
+      "expected_answer": "7,60,123 metric tonnes",
+      "actual_answer": "7,60,123",
+      "answer_correct": true,
+      "evidence_found": true,
+      "relevant_rank": 1,
+      "retrieved": [
+        {
+          "chunk_id": "c4c819fb88ae4ce897053f77930c3d84_p37_c1",
+          "document_name": "BRSR202425.pdf",
+          "page_start": 37,
+          "page_end": 37,
+          "score": 0.0164
+        },
+        {
+          "chunk_id": "c4c819fb88ae4ce897053f77930c3d84_p37_c0",
+          "document_name": "BRSR202425.pdf",
+          "page_start": 37,
+          "page_end": 37,
+          "score": 0.0161
+        },
+        {
+          "chunk_id": "c4c819fb88ae4ce897053f77930c3d84_p50_c0",
+          "document_name": "BRSR202425.pdf",
+          "page_start": 50,
+          "page_end": 50,
+          "score": 0.0156
+        },
+        {
+          "chunk_id": "c4c819fb88ae4ce897053f77930c3d84_p21_c0",
+          "document_name": "BRSR202425.pdf",
+          "page_start": 21,
+          "page_end": 21,
+          "score": 0.0154
+        },
+        {
+          "chunk_id": "c4c819fb88ae4ce897053f77930c3d84_p22_c0",
+          "document_name": "BRSR202425.pdf",
+          "page_start": 22,
+          "page_end": 22,
+          "score": 0.015
+        }
+      ],
+      "abstention_expected": false,
+      "abstention_correct": null
+    },
+    {
+      "id": "Q15",
+      "category": "waste",
+      "question": "How much waste was recovered in FY 2024-25?",
+      "expected_answer": "7,37,961 metric tonnes",
+      "actual_answer": "7,37,961",
+      "answer_correct": true,
+      "evidence_found": true,
+      "relevant_rank": 1,
+      "retrieved": [
+        {
+          "chunk_id": "c4c819fb88ae4ce897053f77930c3d84_p37_c1",
+          "document_name": "BRSR202425.pdf",
+          "page_start": 37,
+          "page_end": 37,
+          "score": 0.0163
+        },
+        {
+          "chunk_id": "c4c819fb88ae4ce897053f77930c3d84_p37_c0",
+          "document_name": "BRSR202425.pdf",
+          "page_start": 37,
+          "page_end": 37,
+          "score": 0.0163
+        },
+        {
+          "chunk_id": "c4c819fb88ae4ce897053f77930c3d84_p50_c0",
+          "document_name": "BRSR202425.pdf",
+          "page_start": 50,
+          "page_end": 50,
+          "score": 0.0156
+        },
+        {
+          "chunk_id": "c4c819fb88ae4ce897053f77930c3d84_p13_c0",
+          "document_name": "BRSR202425.pdf",
+          "page_start": 13,
+          "page_end": 13,
+          "score": 0.015
+        },
+        {
+          "chunk_id": "c4c819fb88ae4ce897053f77930c3d84_p21_c0",
+          "document_name": "BRSR202425.pdf",
+          "page_start": 21,
+          "page_end": 21,
+          "score": 0.015
+        }
+      ],
+      "abstention_expected": false,
+      "abstention_correct": null
+    },
+    {
+      "id": "Q16",
+      "category": "waste",
+      "question": "How much waste was disposed in FY 2024-25?",
+      "expected_answer": "22,162 metric tonnes",
+      "actual_answer": "22,162 metric tonnes",
+      "answer_correct": true,
+      "evidence_found": true,
+      "relevant_rank": 1,
+      "retrieved": [
+        {
+          "chunk_id": "c4c819fb88ae4ce897053f77930c3d84_p37_c1",
+          "document_name": "BRSR202425.pdf",
+          "page_start": 37,
+          "page_end": 37,
+          "score": 0.0164
+        },
+        {
+          "chunk_id": "c4c819fb88ae4ce897053f77930c3d84_p37_c0",
+          "document_name": "BRSR202425.pdf",
+          "page_start": 37,
+          "page_end": 37,
+          "score": 0.0161
+        },
+        {
+          "chunk_id": "c4c819fb88ae4ce897053f77930c3d84_p50_c0",
+          "document_name": "BRSR202425.pdf",
+          "page_start": 50,
+          "page_end": 50,
+          "score": 0.0157
+        },
+        {
+          "chunk_id": "c4c819fb88ae4ce897053f77930c3d84_p13_c0",
+          "document_name": "BRSR202425.pdf",
+          "page_start": 13,
+          "page_end": 13,
+          "score": 0.0149
+        },
+        {
+          "chunk_id": "c4c819fb88ae4ce897053f77930c3d84_p21_c0",
+          "document_name": "BRSR202425.pdf",
+          "page_start": 21,
+          "page_end": 21,
+          "score": 0.0148
+        }
+      ],
+      "abstention_expected": false,
+      "abstention_correct": null
+    },
+    {
+      "id": "Q17",
+      "category": "workforce",
+      "question": "How many total employees were reported at the end of FY 2024-25?",
+      "expected_answer": "39,158",
+      "actual_answer": "39,158",
+      "answer_correct": true,
+      "evidence_found": true,
+      "relevant_rank": 2,
+      "retrieved": [
+        {
+          "chunk_id": "c4c819fb88ae4ce897053f77930c3d84_p33_c0",
+          "document_name": "BRSR202425.pdf",
+          "page_start": 33,
+          "page_end": 33,
+          "score": 0.0155
+        },
+        {
+          "chunk_id": "c4c819fb88ae4ce897053f77930c3d84_p25_c0",
+          "document_name": "BRSR202425.pdf",
+          "page_start": 25,
+          "page_end": 25,
+          "score": 0.015
+        },
+        {
+          "chunk_id": "c4c819fb88ae4ce897053f77930c3d84_p26_c1",
+          "document_name": "BRSR202425.pdf",
+          "page_start": 26,
+          "page_end": 26,
+          "score": 0.0143
+        },
+        {
+          "chunk_id": "c4c819fb88ae4ce897053f77930c3d84_p24_c0",
+          "document_name": "BRSR202425.pdf",
+          "page_start": 24,
+          "page_end": 24,
+          "score": 0.0143
+        },
+        {
+          "chunk_id": "c4c819fb88ae4ce897053f77930c3d84_p49_c1",
+          "document_name": "BRSR202425.pdf",
+          "page_start": 49,
+          "page_end": 49,
+          "score": 0.0141
+        }
+      ],
+      "abstention_expected": false,
+      "abstention_correct": null
+    },
+    {
+      "id": "Q18",
+      "category": "workforce",
+      "question": "What percentage of the Board of Directors were female?",
+      "expected_answer": "14.29%",
+      "actual_answer": "14.29%",
+      "answer_correct": true,
+      "evidence_found": true,
+      "relevant_rank": 2,
+      "retrieved": [
+        {
+          "chunk_id": "c4c819fb88ae4ce897053f77930c3d84_p32_c1",
+          "document_name": "BRSR202425.pdf",
+          "page_start": 32,
+          "page_end": 32,
+          "score": 0.022
+        },
+        {
+          "chunk_id": "c4c819fb88ae4ce897053f77930c3d84_p5_c0",
+          "document_name": "BRSR202425.pdf",
+          "page_start": 5,
+          "page_end": 5,
+          "score": 0.0195
+        },
+        {
+          "chunk_id": "c4c819fb88ae4ce897053f77930c3d84_p16_c2",
+          "document_name": "BRSR202425.pdf",
+          "page_start": 16,
+          "page_end": 16,
+          "score": 0.0161
+        },
+        {
+          "chunk_id": "c4c819fb88ae4ce897053f77930c3d84_p44_c0",
+          "document_name": "BRSR202425.pdf",
+          "page_start": 44,
+          "page_end": 44,
+          "score": 0.0143
+        },
+        {
+          "chunk_id": "c4c819fb88ae4ce897053f77930c3d84_p19_c1",
+          "document_name": "BRSR202425.pdf",
+          "page_start": 19,
+          "page_end": 19,
+          "score": 0.0141
+        }
+      ],
+      "abstention_expected": false,
+      "abstention_correct": null
+    },
+    {
+      "id": "Q19",
+      "category": "abstention",
+      "question": "What was Reliance Industries' total moon-mining revenue in FY 2024-25?",
+      "expected_answer": null,
+      "actual_answer": "This information is not available in the provided report context.",
+      "answer_correct": true,
+      "evidence_found": true,
+      "relevant_rank": null,
+      "retrieved": [
+        {
+          "chunk_id": "c4c819fb88ae4ce897053f77930c3d84_p4_c1",
+          "document_name": "BRSR202425.pdf",
+          "page_start": 4,
+          "page_end": 4,
+          "score": 0.016
+        },
+        {
+          "chunk_id": "c4c819fb88ae4ce897053f77930c3d84_p35_c0",
+          "document_name": "BRSR202425.pdf",
+          "page_start": 35,
+          "page_end": 35,
+          "score": 0.0156
+        },
+        {
+          "chunk_id": "c4c819fb88ae4ce897053f77930c3d84_p37_c0",
+          "document_name": "BRSR202425.pdf",
+          "page_start": 37,
+          "page_end": 37,
+          "score": 0.0146
+        },
+        {
+          "chunk_id": "c4c819fb88ae4ce897053f77930c3d84_p44_c0",
+          "document_name": "BRSR202425.pdf",
+          "page_start": 44,
+          "page_end": 44,
+          "score": 0.0143
+        },
+        {
+          "chunk_id": "c4c819fb88ae4ce897053f77930c3d84_p35_c1",
+          "document_name": "BRSR202425.pdf",
+          "page_start": 35,
+          "page_end": 35,
+          "score": 0.0138
+        }
+      ],
+      "abstention_expected": true,
+      "abstention_correct": true
+    },
+    {
+      "id": "Q20",
+      "category": "abstention",
+      "question": "How many Mars exploration missions did Reliance Industries complete in FY 2024-25?",
+      "expected_answer": null,
+      "actual_answer": "This information is not available in the provided report context.",
+      "answer_correct": true,
+      "evidence_found": true,
+      "relevant_rank": null,
+      "retrieved": [
+        {
+          "chunk_id": "c4c819fb88ae4ce897053f77930c3d84_p8_c0",
+          "document_name": "BRSR202425.pdf",
+          "page_start": 8,
+          "page_end": 8,
+          "score": 0.0148
+        },
+        {
+          "chunk_id": "c4c819fb88ae4ce897053f77930c3d84_p39_c2",
+          "document_name": "BRSR202425.pdf",
+          "page_start": 39,
+          "page_end": 39,
+          "score": 0.0147
+        },
+        {
+          "chunk_id": "c4c819fb88ae4ce897053f77930c3d84_p4_c1",
+          "document_name": "BRSR202425.pdf",
+          "page_start": 4,
+          "page_end": 4,
+          "score": 0.0137
+        },
+        {
+          "chunk_id": "c4c819fb88ae4ce897053f77930c3d84_p4_c0",
+          "document_name": "BRSR202425.pdf",
+          "page_start": 4,
+          "page_end": 4,
+          "score": 0.0133
+        },
+        {
+          "chunk_id": "c4c819fb88ae4ce897053f77930c3d84_p37_c0",
+          "document_name": "BRSR202425.pdf",
+          "page_start": 37,
+          "page_end": 37,
+          "score": 0.0133
+        }
+      ],
+      "abstention_expected": true,
+      "abstention_correct": true
+    }
+  ]
+}
