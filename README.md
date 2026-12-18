@@ -273,6 +273,13 @@ evaluation/
 └── results/                          # JSON reports (committed)
 ```
 
+No Qdrant Cloud cluster? Store the vectors locally instead: in `.env`, leave
+`QDRANT_URL` empty and set `QDRANT_PATH=qdrant_data`, then ingest the report once:
+
+```powershell
+python scripts\ingest_pdf.py path\to\BRSR202425.pdf
+```
+
 Run the full benchmark (retrieval, answers and refusals):
 
 ```powershell

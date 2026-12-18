@@ -1,3 +1,4 @@
+import atexit
 import os
 import uuid
 from dotenv import load_dotenv
@@ -7,6 +8,10 @@ from qdrant_client.models import Distance, VectorParams, PointStruct, Filter, Fi
 load_dotenv()
 QDRANT_URL = os.getenv("QDRANT_URL")
 QDRANT_API_KEY = os.getenv("QDRANT_API_KEY")
+# Local mode: set QDRANT_PATH (and leave QDRANT_URL empty) to store vectors in a
+# folder on disk instead of Qdrant Cloud. Useful for running the evaluation
+# without a cloud cluster. Only one process can open the folder at a time.
+QDRANT_PATH = os.getenv("QDRANT_PATH")
 VECTOR_SIZE = 384
 COLLECTION_NAME = "brsr_docs"
 _client = None
@@ -14,9 +19,13 @@ _client = None
 def get_client():
     global _client
     if _client is None:
-        if not QDRANT_URL:
-            raise RuntimeError("QDRANT_URL is not configured.")
-        _client = QdrantClient(url=QDRANT_URL, api_key=QDRANT_API_KEY)
+        if QDRANT_URL:
+            _client = QdrantClient(url=QDRANT_URL, api_key=QDRANT_API_KEY)
+        elif QDRANT_PATH:
+            _client = QdrantClient(path=QDRANT_PATH)
+            atexit.register(_client.close)  # release the folder lock cleanly on exit
+        else:
+            raise RuntimeError("Set QDRANT_URL (Qdrant Cloud) or QDRANT_PATH (local folder).")
     return _client
 
 def ensure_collection(collection_name=COLLECTION_NAME):
@@ -28,6 +37,9 @@ def ensure_collection(collection_name=COLLECTION_NAME):
         )
 
     # document_id is used for filtered retrieval, so Qdrant needs a payload index.
+    # (Local mode filters without one and warns if asked to build it.)
+    if not QDRANT_URL:
+        return
     collection_info = client.get_collection(collection_name)
     payload_schema = collection_info.payload_schema or {}
     if "document_id" not in payload_schema:

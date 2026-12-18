@@ -5,3 +5,6 @@ chroma_db/
 .env
 evaluation/results/*
 !evaluation/results/*.json
+
+# Local Qdrant storage (QDRANT_PATH)
+qdrant_data/
