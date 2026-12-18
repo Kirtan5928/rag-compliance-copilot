@@ -1,18 +1,18 @@
 {
   "dataset": "RIL BRSR FY 2024-25",
   "source": "https://www.ril.com/reports/BRSR202425.pdf",
-  "version": "1.0",
+  "version": "1.1",
   "notes": [
     "Harder refusal tests. Each question asks for a metric the report DOES cover, but for a financial year it does not cover.",
     "A BRSR reports only the current financial year (FY 2024-25) and the previous one (FY 2023-24), so the retriever will find tables that look relevant and the model must still refuse.",
     "This tests year disambiguation, which the original moon-mining and Mars questions did not.",
-    "Before quoting results, search the PDF once for each year string (e.g. 'FY 2021-22') to confirm it really is absent."
+    "Every year used here is checked against the report text with evaluation/check_years_absent.py; v1.1 replaced FY 2021-22 and FY 2022-23, which do appear in the RIL report."
   ],
   "questions": [
     {
       "id": "H01",
       "category": "abstention_year",
-      "question": "What was the total energy consumed in FY 2021-22?",
+      "question": "What was the total energy consumed in FY 2019-20?",
       "answerable": false,
       "expected_answer": null,
       "evidence_keywords": []
@@ -36,7 +36,7 @@
     {
       "id": "H04",
       "category": "abstention_year",
-      "question": "What was the total waste generated in FY 2021-22?",
+      "question": "What was the total waste generated in FY 2020-21?",
       "answerable": false,
       "expected_answer": null,
       "evidence_keywords": []
@@ -52,7 +52,7 @@
     {
       "id": "H06",
       "category": "abstention_year",
-      "question": "What was the energy intensity per rupee of turnover in FY 2022-23?",
+      "question": "What was the energy intensity per rupee of turnover in FY 2019-20?",
       "answerable": false,
       "expected_answer": null,
       "evidence_keywords": []
