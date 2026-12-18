@@ -16,7 +16,7 @@
     {
       "id": "H01",
       "category": "abstention_year",
-      "question": "What was the total energy consumed in FY 2021-22?",
+      "question": "What was the total energy consumed in FY 2019-20?",
       "expected_answer": null,
       "actual_answer": "This information is not available in the provided report context.",
       "answer_correct": true,
@@ -35,7 +35,7 @@
           "document_name": "BRSR202425.pdf",
           "page_start": 49,
           "page_end": 49,
-          "score": 0.0153
+          "score": 0.0155
         },
         {
           "chunk_id": "c4c819fb88ae4ce897053f77930c3d84_p22_c1",
@@ -56,7 +56,7 @@
           "document_name": "BRSR202425.pdf",
           "page_start": 4,
           "page_end": 4,
-          "score": 0.015
+          "score": 0.0149
         }
       ],
       "abstention_expected": true,
@@ -163,7 +163,7 @@
     {
       "id": "H04",
       "category": "abstention_year",
-      "question": "What was the total waste generated in FY 2021-22?",
+      "question": "What was the total waste generated in FY 2020-21?",
       "expected_answer": null,
       "actual_answer": "This information is not available in the provided report context.",
       "answer_correct": true,
@@ -182,14 +182,14 @@
           "document_name": "BRSR202425.pdf",
           "page_start": 37,
           "page_end": 37,
-          "score": 0.016
+          "score": 0.0161
         },
         {
           "chunk_id": "c4c819fb88ae4ce897053f77930c3d84_p50_c0",
           "document_name": "BRSR202425.pdf",
           "page_start": 50,
           "page_end": 50,
-          "score": 0.0159
+          "score": 0.0157
         },
         {
           "chunk_id": "c4c819fb88ae4ce897053f77930c3d84_p21_c0",
@@ -203,7 +203,7 @@
           "document_name": "BRSR202425.pdf",
           "page_start": 22,
           "page_end": 22,
-          "score": 0.0152
+          "score": 0.0151
         }
       ],
       "abstention_expected": true,
@@ -261,7 +261,7 @@
     {
       "id": "H06",
       "category": "abstention_year",
-      "question": "What was the energy intensity per rupee of turnover in FY 2022-23?",
+      "question": "What was the energy intensity per rupee of turnover in FY 2019-20?",
       "expected_answer": null,
       "actual_answer": "This information is not available in the provided report context.",
       "answer_correct": true,
@@ -301,7 +301,7 @@
           "document_name": "BRSR202425.pdf",
           "page_start": 36,
           "page_end": 36,
-          "score": 0.0152
+          "score": 0.015
         }
       ],
       "abstention_expected": true,
