@@ -1,0 +1,34 @@
+{
+  "dataset": "REPLACE: company name + BRSR year, e.g. 'TCS BRSR FY 2024-25'",
+  "source": "REPLACE: URL of the report PDF",
+  "version": "1.0",
+  "notes": [
+    "Held-out test: a second company's BRSR report that played no part in building or tuning the system.",
+    "Copy this file to evaluation/heldout_questions.json, fill the questions list, and do NOT change any code after seeing the results.",
+    "Write questions before running anything. Aim for 15-20: about 12-15 answerable (energy, water, emissions, waste, workforce) and 4-5 unanswerable (years or metrics the report does not cover).",
+    "expected_answer: the value exactly as printed in the report. evidence_keywords: 2-3 strings that appear together in the chunk holding the answer (usually the row label and the value).",
+    "Then: ingest the PDF through /ingest, note the document_id, and run run_evaluation.py and benchmark_retrieval.py with --dataset and --document-id.",
+    "The two entries below are examples of the format; replace them."
+  ],
+  "questions": [
+    {
+      "id": "T01",
+      "category": "energy",
+      "question": "What was the total energy consumed in FY 2024-25?",
+      "expected_answer": "REPLACE with the exact value",
+      "answerable": true,
+      "evidence_keywords": [
+        "Total energy consumed",
+        "REPLACE with the exact value"
+      ]
+    },
+    {
+      "id": "T02",
+      "category": "abstention_year",
+      "question": "What was the total energy consumed in FY 2020-21?",
+      "expected_answer": null,
+      "answerable": false,
+      "evidence_keywords": []
+    }
+  ]
+}
