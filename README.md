@@ -181,7 +181,32 @@ The final run also included deliberately unsupported questions such as fictional
 | The structured rerank boost was added for one table question (Q18, female share of the Board) | `STRUCTURED_BOOST=0` / `--no-structured-boost`; `benchmark_retrieval.py` now reports hybrid retrieval with and without it |
 | The two refusal questions (moon mining, Mars missions) are easy to reject | `evaluation/hard_abstention_questions.json`: real metrics asked for years the report does not cover, so the retriever finds tables that look relevant and the model must still refuse |
 
-Results for these runs will be added here once measured.
+### Measured results (re-run December 2026, local Qdrant, all-MiniLM-L6-v2 embeddings)
+
+Retrieval on the 18 answerable golden questions:
+
+| Retrieval | Recall@5 | MRR |
+|---|---:|---:|
+| Dense (vector) only | 77.78% | 0.722 |
+| BM25 only | 94.44% | 0.835 |
+| Hybrid RRF, no structured boost | 94.44% | 0.803 |
+| Hybrid RRF + structured boost | **100%** | 0.831 |
+
+What this shows: **BM25 is what fixed retrieval** (exact figures and table cells that
+embeddings miss). Fusing it with dense search did not add recall on this set. The last
+question (Q18, female share of the Board) is recovered only by the structured boost,
+which was written for that table, so 100% should be read as "94.44% without the rule".
+
+Answers and refusals:
+
+| Run | Answer accuracy (18) | Refusals |
+|---|---:|---:|
+| Golden set, with boost | 18 / 18 | 2 / 2 |
+| Golden set, without boost | 17 / 18 (Q18: retrieval miss) | 2 / 2 |
+| Hard refusal set (real metrics, years not in the report) | n/a | 8 / 8 |
+
+Without the boost, the single failure is a retrieval miss, not a wrong answer from the
+model. Raw outputs are in `evaluation/results/`.
 
 ---
 
