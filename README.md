@@ -7,10 +7,10 @@
 **Upload a report → retrieve the right evidence → generate a grounded answer → inspect the source**
 
 <p>
-  <img src="https://img.shields.io/badge/Status-Production%20Ready-39d353?style=for-the-badge&labelColor=161b22" alt="Status">
+  <img src="https://github.com/Kirtan5928/rag-compliance-copilot/actions/workflows/backend.yml/badge.svg" alt="Backend Checks">
   <img src="https://img.shields.io/badge/RAG-Hybrid%20Retrieval-58a6ff?style=for-the-badge&labelColor=161b22" alt="RAG">
   <img src="https://img.shields.io/badge/Evaluation-20%20Questions-6e40c9?style=for-the-badge&labelColor=161b22" alt="Evaluation">
-  <img src="https://img.shields.io/badge/Recall%40K5-100%25-39d353?style=for-the-badge&labelColor=161b22" alt="Recall">
+  <img src="https://img.shields.io/badge/Hybrid%20Recall%40K5-94%25-39d353?style=for-the-badge&labelColor=161b22" alt="Recall">
 </p>
 
 <p>
@@ -28,7 +28,7 @@
 </div>
 
 > [!IMPORTANT]
-> **Final benchmark:** 20 questions • 18 answerable • 2 unanswerable • **100% Recall@5 • 0.8213 MRR • 100% answer accuracy • 100% abstention accuracy**.
+> **Benchmark (18 answerable questions):** Recall@5 is **94.44%** with hybrid search, and 100% after adding a rule for one table question. Answers were correct for 17/18 without that rule and 18/18 with it. Both unanswerable questions were refused.
 >
 > These metrics are specific to the **RIL BRSR FY 2024–25** golden dataset and are not presented as a guarantee for arbitrary unseen PDFs.
 
@@ -54,8 +54,6 @@ It is built to handle the details that make compliance documents difficult to qu
 ---
 
 ## 🧭 Architecture
-
-GitHub renders Mermaid diagrams directly inside Markdown, so the architecture below is interactive and remains close to the implementation. citeturn0search1turn0search0
 
 ### End-to-end system
 
